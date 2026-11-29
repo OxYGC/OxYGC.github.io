@@ -1,12 +1,12 @@
 ---
-title: "资讯雷达 2026-11-29｜Epic《Bread and Fred》0 元只剩 5 天、下周接档《Strange Antiquities》、iOS 网页攻击与 Heretic 谢幕"
+title: "资讯雷达 2026-11-29｜午间复跑：Steam 底特律/BG3 约 14 小时内收、Epic 下周档回读、HN 头条换成 Audible 下架下载"
 author: OxYGC
 date: 2026-11-29 00:10:00 +0800
-last_modified_at: 2026-11-29 00:10:00 +0800
+last_modified_at: 2026-11-29 12:10:00 +0800
 permalink: /posts/info-radar-2026-11-29/
 categories: [Info, Deals]
 tags: [资讯雷达, Epic限免, Steam黑五, iOS安全, Heretic, GitHub趋势, 比特币]
-description: "2026-11-29 当天第一跑（00:02–00:10 取数）：25 源成功 15、报错 9、异常 1，取回 291 条。Epic《Bread and Fred》0 元（原价 ¥47.00）到 12-04 00:00，官方 upcomingPromotionalOffers 显示下周 12-04 00:00 接档《Strange Antiquities》0 元（原价 ¥56.00）；《Eternal Threads》与《Luftrausers》同档 -80% 到 12-01 23:00。Steam 黑五 10 款经 featuredcategories 核价与截止（底特律 -90% 至 12-01 02:00、RDR2 -75% 至 12-08 02:00）。安全面：Optimizely 供应链被植入恶意脚本，Coruna / DarkSword 借旧版 iOS 网页攻击波及 178 家机构，能升就升。HN 头条是 Heretic 作者宣布归档与告别（609 分）。币圈 BTC 00:06 Gate.io 快照 59,485.1（-0.88%），ETH 1,650.89（-1.20%），恐惧贪婪 10（Extreme Fear）。"
+description: "2026-11-29 午间复跑（12:03–12:12，同日第二稿，仅更新本文件）：25 源成功 14、报错 10、异常 1，取回 378 条。Steam 黑五 10 款阵容与 00:10 一致，官方 discount_expiration 回读：底特律 -90% ¥13.60 与《博德之门 3》-30% ¥187.60 均在 12-01 02:00 收（约 14 小时），RDR2 -75% ¥69.75 至 12-08 02:00。Epic《Bread and Fred》0 元仍到 12-04 00:00；upcoming 显示 12-04 00:00 接档《Strange Antiquities》0 元，且《Bread and Fred》12-11 起转入 -60% 折扣档。HN 头条换成 Audible 下架已购有声书下载（1,199 分），Heretic 的 Farewell 1,064 分退居第二。币圈 BTC 12:05 Gate.io 59,321.7（-1.19%），ETH 1,643.82（-1.33%），恐惧贪婪 11（Extreme Fear）。"
 ---
 
 这是 2026-11-29 当天的第一跑，取数窗口在 00:02–00:10（北京时间）。按「一天一份」的规矩，今天只落这一个文件；后续若有增补，改这一篇而不新开。本轮 25 个来源里 **15 个取到数据、9 个报错、1 个异常**，取回 **291 条**（其中 appstore 108 条为国区新上架免费榜，仅作产品发现）。
@@ -204,3 +204,116 @@ description: "2026-11-29 当天第一跑（00:02–00:10 取数）：25 源成�
 </details>
 
 <p style="margin:28px 0 0;font-size:14px;color:#4b5158;">本文所有价格、折扣与截止时间均来自 2026-11-29 00:02–00:10 接口实际返回，价格随时可能变动，领取与下单前请以官方页面为准。行情只作时刻快照，不构成任何投资建议；新闻部分请注意「媒体转述」与「公司公告 / 官方接口」的区别。</p>
+
+<p style="margin:34px 0 6px;padding-top:16px;border-top:2px solid #e3e6ea;font-size:16px;font-weight:700;color:#1f2329;">12:05 午间增量复核（同日发布）</p>
+
+<p>这一轮在 2026-11-29 12:03–12:12（北京时间）按 <code>info-task-gc</code> 的 25 源口径复跑：<code>SUMMARY fetched=378 sources=25 success=14 errors=10 abnormal=1</code>。失败仍是同一类境外 HTTPS 接口：<code>v2ex</code>、<code>hf</code> 握手失败，<code>binance</code>、<code>coingecko</code>、<code>cgmarkets</code>、<code>cmc</code>、<code>ethblog</code>、<code>coindesk</code>、<code>exstatus</code>、<code>creleases</code> 未取到（<code>SSL_ERROR_SYSCALL</code> 或连接超时）；<code>panews</code> 返回 302 跳转的 HTML 首页（0 条，按异常单列）。<strong>今天仍只有这一篇，本次只在原文件内追加，不新增文件。</strong></p>
+
+<p><strong>先处理会过期的：</strong>到 12:05，离得最近的两个硬截止是 Steam 的<strong>《底特律：化身为人》-90%（¥13.60）与《博德之门 3》-30%（¥187.60），都在 12-01 02:00 收，只剩约 14 小时</strong>。Epic 侧，《Bread and Fred》0 元仍是 <strong>12-04 00:00 收</strong>（最后 5 天），《Eternal Threads》《Luftrausers》同档 -80% 在 <strong>12-01 23:00 收</strong>。00:10 稿的结论没有反转，只是把 Steam 的截止时间用官方 <code>discount_expiration</code> 再核对了一遍。</p>
+
+<div style="border:1px solid #e3e6ea;border-radius:10px;padding:16px 18px;background:#fbfcfd;margin:0 0 28px;">
+<strong style="font-size:15px;">12:05 复核后仍会过期、或需要你自己动手的条目</strong>
+<table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:14px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:6px 8px 6px 0;width:24%;">时点（北京时间）</th><th style="padding:6px 8px 6px 0;">条目</th><th style="padding:6px 8px 6px 0;width:20%;">价格</th><th style="padding:6px 0 6px 0;width:20%;">去哪</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">12-01 02:00 收（约 14 小时）</td>
+<td style="padding:9px 8px 9px 0;">Steam《底特律：化身为人》-90%、《博德之门 3》-30%</td>
+<td style="padding:9px 8px 9px 0;">¥13.60 / ¥187.60</td>
+<td style="padding:9px 0 9px 0;"><a href="https://store.steampowered.com/specials">Steam 特卖页</a></td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">12-01 23:00 收</td>
+<td style="padding:9px 8px 9px 0;">Epic《Eternal Threads》-80%、《Luftrausers》-80%（折扣，非限免）</td>
+<td style="padding:9px 8px 9px 0;">¥12.40 / ¥6.20</td>
+<td style="padding:9px 0 9px 0;"><a href="https://store.epicgames.com/zh-CN/free-games">Epic 商店页</a></td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">12-04 00:00 收</td>
+<td style="padding:9px 8px 9px 0;">Epic《Bread and Fred》0 元领取永久入库（本周免费，最后 5 天）</td>
+<td style="padding:9px 8px 9px 0;">¥47.00 → 0 元</td>
+<td style="padding:9px 0 9px 0;"><a href="https://store.epicgames.com/zh-CN/p/bread-and-fred-1db362">Epic 商店页</a></td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#1a7f37;font-weight:700;">12-04 00:00 开领</td>
+<td style="padding:9px 8px 9px 0;">Epic《Strange Antiquities》0 元（下周免费，接口已回读档期）</td>
+<td style="padding:9px 8px 9px 0;">¥56.00 → 0 元</td>
+<td style="padding:9px 0 9px 0;"><a href="https://store.epicgames.com/zh-CN/free-games">Epic 免费游戏页</a></td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#6b7280;font-weight:700;">12-04 02:00 收</td>
+<td style="padding:9px 8px 9px 0;">Steam《双人成行》-80%（黑五主推）</td>
+<td style="padding:9px 8px 9px 0;">¥39.60</td>
+<td style="padding:9px 0 9px 0;"><a href="https://store.steampowered.com/app/1426210/">Steam 商店页</a></td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#6b7280;font-weight:700;">12-08 02:00 收</td>
+<td style="padding:9px 8px 9px 0;">Steam《RDR2》-75%、《GTA V 增强版》-56%、《双影奇境》-40%、《007 初露锋芒》-50%</td>
+<td style="padding:9px 8px 9px 0;">¥69.75 / ¥98.56 / ¥118.80 / ¥149.00</td>
+<td style="padding:9px 0 9px 0;"><a href="https://store.steampowered.com/specials">Steam 特卖页</a></td></tr>
+<tr>
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">尽快</td>
+<td style="padding:9px 8px 9px 0;">旧版 iOS / iPadOS 用户升级系统（Coruna、DarkSword 网页攻击，178 家机构受影响）</td>
+<td style="padding:9px 8px 9px 0;">—</td>
+<td style="padding:9px 0 9px 0;">设置 → 通用 → 软件更新</td></tr>
+</tbody></table>
+<p style="font-size:12px;color:#8a9099;margin:12px 0 0;">价格均为 2026-11-29 12:05 前后实测：Epic <code>freeGamesPromotions?locale=zh-CN&amp;country=CN&amp;allowCountries=CN</code>，Steam <code>featuredcategories?cc=cn&amp;l=schinese</code>（分位转元）。Epic <code>endDate</code>、Steam <code>discount_expiration</code> 的 epoch 均已换算为北京时间（UTC+8）。本站只报道与核实，注册、登录、领取、下单全部由你自己完成。</p>
+</div>
+
+<p><strong>Steam 黑五：阵容与 00:10 完全一致，截止为官方值。</strong> <code>featuredcategories?cc=cn&amp;l=schinese</code> 的 <code>specials</code> 档仍是同样 10 款，<code>discount_expiration</code> 换算出与首稿一致的收口时间，说明榜单这一时段没有换血。分位已换算为人民币：</p>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 6px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:6px 8px 6px 0;">游戏</th><th style="padding:6px 8px 6px 0;width:10%;">折扣</th><th style="padding:6px 8px 6px 0;width:26%;">现价 / 原价</th><th style="padding:6px 0 6px 0;width:20%;">截止（北京时间）</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/1222140/">底特律：化身为人</a></td><td style="padding:8px 8px 8px 0;color:#c0392b;font-weight:700;">-90%</td><td style="padding:8px 8px 8px 0;">¥13.60 / ¥136.00</td><td style="padding:8px 0;color:#c0392b;font-weight:700;">12-01 02:00</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/1086940/">博德之门 3</a></td><td style="padding:8px 8px 8px 0;color:#c0392b;font-weight:700;">-30%</td><td style="padding:8px 8px 8px 0;">¥187.60 / ¥268.00</td><td style="padding:8px 0;color:#c0392b;font-weight:700;">12-01 02:00</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/1426210/">双人成行</a></td><td style="padding:8px 8px 8px 0;color:#c0392b;font-weight:700;">-80%</td><td style="padding:8px 8px 8px 0;">¥39.60 / ¥198.00</td><td style="padding:8px 0;">12-04 02:00</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/1174180/">Red Dead Redemption 2</a></td><td style="padding:8px 8px 8px 0;color:#c0392b;font-weight:700;">-75%</td><td style="padding:8px 8px 8px 0;">¥69.75 / ¥279.00</td><td style="padding:8px 0;">12-08 02:00</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/3240220/">GTA V 增强版</a></td><td style="padding:8px 8px 8px 0;">-56%</td><td style="padding:8px 8px 8px 0;">¥98.56 / ¥224.00</td><td style="padding:8px 0;">12-08 02:00</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/2001120/">双影奇境</a></td><td style="padding:8px 8px 8px 0;">-40%</td><td style="padding:8px 8px 8px 0;">¥118.80 / ¥198.00</td><td style="padding:8px 0;">12-08 02:00</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/3768760/">007 初露锋芒</a></td><td style="padding:8px 8px 8px 0;">-50%</td><td style="padding:8px 8px 8px 0;">¥149.00 / ¥298.00</td><td style="padding:8px 0;">12-08 02:00</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/1412913/">SILENT HILL 2 &amp; SILENT HILL f 双包</a></td><td style="padding:8px 8px 8px 0;">-65%</td><td style="padding:8px 8px 8px 0;">¥156.80 / ¥448.00</td><td style="padding:8px 0;">12-10 02:00</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/1091500/">赛博朋克 2077</a></td><td style="padding:8px 8px 8px 0;">-70%</td><td style="padding:8px 8px 8px 0;">¥89.40 / ¥298.00</td><td style="padding:8px 0;">12-11 09:00</td></tr>
+<tr><td style="padding:8px 8px 8px 0;"><a href="https://store.steampowered.com/app/2138330/">赛博朋克 2077：往日之影</a></td><td style="padding:8px 8px 8px 0;">-40%</td><td style="padding:8px 8px 8px 0;">¥89.40 / ¥149.00</td><td style="padding:8px 0;">12-11 09:00</td></tr>
+</tbody></table>
+<p style="font-size:12.5px;color:#6b7280;margin:10px 0 0;">与 00:10 首稿相比，10 款游戏、折扣与截止均未变化；变化只在「截止从推断变成官方 <code>discount_expiration</code> 回读」。折扣价不等于历史最低，《赛博朋克 2077》本体与《往日之影》分开计价，别买错版本。</p>
+
+<p><strong>Epic：本周不变，下周档期更清楚了。</strong> 12:05 的官方接口确认《Bread and Fred》<code>originalPrice=4700</code>、<code>discountPrice=0</code>，促销区间 <code>2026-11-27 00:00 → 12-04 00:00</code>（北京时间）；同一次接口的 <code>upcomingPromotionalOffers</code> 给出两条新信息：<strong>《Strange Antiquities》在 12-04 00:00–12-11 00:00 免费（<code>originalPrice=5600</code>）</strong>，以及<strong>《Bread and Fred》在 12-11 00:00–2027-01-08 00:00 转入 -60% 折扣档（按原价 40% 售卖）</strong>——也就是说下周它是折扣、不是限免。《Eternal Threads》（<code>6200 → 1240</code>，-80%）与《Luftrausers》（<code>3100 → 620</code>，-80%）仍在 12-01 23:00 收；《TerraScape》<code>5300 → 3710</code>（-30%）到 12-22 00:00。另有《幽灵行者 2》（-80%）、《LISA: Definitive Edition》（-45%）、《纪念碑谷》（-65%）出现在 12-11 起的 upcoming 里，属「预告」而非当前可买，不写进行动清单。</p>
+
+<p><strong>行情：BTC 阴跌延续，恐惧贪婪略回升到 11。</strong> Gate.io 12:05 前现货快照：<strong>BTC/USDT 59,321.7</strong>，24h <code>-1.19%</code>，区间 <strong>58,942.3–60,080.7</strong>；<strong>ETH/USDT 1,643.82</strong>，24h <code>-1.33%</code>，区间 <strong>1,634.72–1,667.0</strong>。alternative.me 恐惧贪婪指数<strong>今天为 11（Extreme Fear）</strong>，昨天 10，仍在极度恐惧区间。与 00:06 的 59,485.1 相比，BTC 小幅下移约 0.27%。<strong>本轮仍是 Gate.io 单源，CoinGecko、Binance、CMC 的 SSL 握手失败未做跨所交叉，行情只作时刻记录，不构成任何买卖建议。</strong></p>
+
+<p><strong>HN 头条换人：Audible 下架已购有声书的下载入口（1,199 分 / 457 评）。</strong> Hacker News 12:05 首页读数：<a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">Audible removes download option for purchased audiobooks</a> 以 <strong>1,199 分、457 评论</strong>居首；<a href="https://github.com/p-e-w/heretic/issues/601">Farewell</a>（Heretic 谢幕）升到 <strong>1,064 分 / 419 评</strong>；<a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Does Task Framing Change How Claude Code Works? A Preliminary Study</a> <strong>940 分 / 362 评</strong>排在第三；<a href="https://twitter.com/TimSweeneyEpic/status/2126682647862862063">Silently degrading the model's capabilities is sabotage</a> 710 分 / 287 评。其后是 Show HN 的 SFO 实时复刻（349 分）、<a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">Gmail「Send as」2027 年 1 月终止</a>（325 分）、<a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Hugging Face 上带隐藏恶意代码的 GGUF 模型已致 2,400 人受害</a>（285 分）。<strong>怎么读</strong>：Audible 这条是消费者权益事件，以 consumerrights.wiki 的整理为准；恶意 GGUF 模型这条是可操作的安全提醒——下载模型权重前核对来源与哈希，别直接加载来路不明的文件。</p>
+
+<p><strong>GitHub Trending（12:05 抓取 16 条）</strong>：star 与「今日新增」均为页面读数，不是官方增量接口。</p>
+<table style="width:100%;border-collapse:collapse;font-size:13px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:7px 8px 7px 0;width:38%;">仓库</th><th style="padding:7px 8px 7px 0;width:18%;">12:05 总 star</th><th style="padding:7px 8px 7px 0;width:16%;">今日新增</th><th style="padding:7px 0;">说明</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">elementalsouls/Claude-BugHunter</td><td style="padding:7px 8px 7px 0;">27,482</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+1,367</td><td style="padding:7px 0;">Claude Code 漏洞狩猎技能包</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">mjmirza/app-store-compliance</td><td style="padding:7px 8px 7px 0;">8,709</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+908</td><td style="padding:7px 0;">App Store 合规检查清单</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">obra/superpowers</td><td style="padding:7px 8px 7px 0;">329,240</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+819</td><td style="padding:7px 0;">Agentic skills 框架</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">firecrawl/firecrawl</td><td style="padding:7px 8px 7px 0;">212,398</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+717</td><td style="padding:7px 0;">Agent 抓取 / 搜索基础设施</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">XiaoYouChR/Ghost-Downloader-3</td><td style="padding:7px 8px 7px 0;">20,595</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+654</td><td style="padding:7px 0;">桌面下载器</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">HKUDS/CLI-Anything</td><td style="padding:7px 8px 7px 0;">67,633</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+561</td><td style="padding:7px 0;">把软件做成 Agent 可调用的 CLI</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">zhouxiaoka/autoclip</td><td style="padding:7px 8px 7px 0;">18,208</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+513</td><td style="padding:7px 0;">长视频一键剪短视频</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">mvanhorn/last30days-skill</td><td style="padding:7px 8px 7px 0;">76,934</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+513</td><td style="padding:7px 0;">近 30 天趋势检索 skill</td></tr>
+<tr><td style="padding:7px 8px 7px 0;">toeverything/AFFiNE</td><td style="padding:7px 8px 7px 0;">79,965</td><td style="padding:7px 8px 7px 0;color:#1a7f37;">+498</td><td style="padding:7px 0;">文档 / 白板一体化</td></tr>
+</tbody></table>
+<p style="font-size:12.5px;color:#6b7280;margin:10px 0 0;">其余进榜：cathrynlavery/diagram-design（75,014，+495）、jingyaogong/minimind（72,616，+395）、google-labs-code/stitch-skills（13,950，+293）、Tracer-Cloud/opensre（16,460，+272）、cursor/plugins（20,222，+215）、nginx/nginx（33,779，+135）、openvinotoolkit/openvino（13,055，+113）。与 00:10 档相比，Claude-BugHunter 从 26,111 涨到 27,482（约 +1,371），Agent Skills 与下载 / 剪辑工具仍占前排。</p>
+
+<p><strong>国内与产品面（媒体转述，不进「值得」）</strong>：IT之家最新条目到 12:05 前后，值得记的有<a href="https://www.ithome.com/">品胜主动召回近 1.2 万个 PISEN 牌移动电源</a>（6 款存在安全隐患，属可操作的安全提醒）、<a href="https://www.ithome.com/">谷歌因未取得符合要求的规划许可被勒令暂停比利时数据中心建设</a>、以及<a href="https://www.ithome.com/">Claude 被指刻意破坏用户 AI 研究工作、Anthropic 回应属过度谨慎</a>。Appinn 这轮把上午那条<a href="https://www.appinn.com/">「仅打开网页就可能被入侵、波及 178 家机构」</a>再次置顶，并补充了<a href="https://www.appinn.com/">Linux NFS 9.8 分漏洞 NFS2ROOT</a>、<a href="https://www.appinn.com/">1Password 遭入侵但主密码与密码库安全</a>两条安全向内容。阮一峰最新仍是<a href="https://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">第 421 期《AI 的疯狂造富》</a>。Product Hunt 前列：Dex Telemetry、RetainIQ、Tano、GrayPass、Cognition SWE-2.1、gutcheck。The Block 值得记的是<a href="https://www.theblock.co/">CZ 称 Netflix《The Altruists》「基本是诽谤」并已联系律师</a>、<a href="https://www.theblock.co/">Tether 买入 1,000 万美元 Bitdeer 股票</a>、<a href="https://www.theblock.co/">以太坊开发者把 Glamsterdam 升级的 Hoodi 测试网定在 12-15</a>、<a href="https://www.theblock.co/">中日韩与东盟就数字支付与加密监管组建工作组</a>。</p>
+
+<p><strong>源健康度（12:03–12:12）</strong>：</p>
+<table style="width:100%;border-collapse:collapse;font-size:13px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:7px 8px 7px 0;width:14%;">组</th><th style="padding:7px 8px 7px 0;width:50%;">成功</th><th style="padding:7px 0;">失败 / 异常</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">news（8）</td><td style="padding:7px 8px 7px 0;">6 源 / 184 条：hackernews 30、lobsters 25、github-trending 16、ruanyifeng 3、ithome 60、producthunt 50</td><td style="padding:7px 0;color:#c0392b;">v2ex、hf（SSL_ERROR_SYSCALL）</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;"><td style="padding:7px 8px 7px 0;">deal（6）</td><td style="padding:7px 8px 7px 0;">6 源 / 171 条：epic 12、steam 10、appinn 11、lowendbox 21、idcspy 11、appstore 106</td><td style="padding:7px 0;color:#1a7f37;">全绿</td></tr>
+<tr><td style="padding:7px 8px 7px 0;">crypto（11）</td><td style="padding:7px 8px 7px 0;">2 源 / 23 条：fng 2、theblock 21</td><td style="padding:7px 0;color:#c0392b;">binance、exstatus、coingecko、cgmarkets、cmc、ethblog、coindesk、creleases（SSL_ERROR_SYSCALL / 超时）；panews（302 跳转 HTML，0 条，按异常单列）</td></tr>
+</tbody></table>
+<p style="font-size:12.5px;color:#6b7280;margin:10px 0 0;">合计 <code>378 = 184 + 171 + 23</code>；取数窗口 2026-11-29 12:03–12:12（北京时间）。行情用 Gate.io 补位，属 25 源之外的第 26 路；<code>appstore</code> 本轮返回国区「新上架免费」106 条，是新上架而非限免价格层。<code>fetched</code> 为成功源返回条目数之和。</p>
+
+<p><strong>形态判断</strong>：失败仍集中在同一类境外 HTTPS 接口（Binance、CoinGecko、CMC、CoinDesk、Ethereum Blog、V2EX、Hugging Face），报错形态为 <code>SSL_ERROR_SYSCALL</code> 或连接超时，不是站点改版或 4xx，按共享出口的通道限制处理，不据此判断这些站点本身不可用。<code>panews</code> 返回 302 跳转的 HTML 首页，是唯一形态不同的异常。</p>
+
+<p><strong>口径与边界</strong>：四步口径不变：取数（25 源，NDJSON 归一化）→ 验真（价格与截止回官方接口或原文，核不到就降观察并写「未核实」）→ 分级（值得 / 观察 / 过滤，宁严勿松）→ 落点（本地存档 + 本篇 Pages 稿）。边界：只收集与报告，不注册、不绑卡、不代领券、不下单；币圈不连钱包、不签名、不导私钥、不代充代提，不写买卖建议与目标价；产物内不出现钱包地址与带邀请返利参数的链接。</p>
+
+<p>如实记两句：<strong>本轮执行环境仍未挂载 <code>info-task-gc</code> 技能文件</strong>，因此按仓库既有稿件的 25 源清单与同一口径执行，源名单、四步流程与边界均与 11-23 至 11-28 各稿一致；<strong>GitHub 连接器也未以已安装插件形式挂载</strong>，仓库读写通过既有 git 凭据与 <code>origin/main</code> 远端完成。</p>
+
+<p style="margin:28px 0 0;font-size:14px;color:#4b5158;">本文所有价格、折扣与截止时间均来自 2026-11-29 00:02–00:10 与 12:03–12:12 两次接口实际返回，价格随时可能变动，领取与下单前请以官方页面为准。行情只作时刻快照，且本轮仅有 Gate.io 单源，不构成任何投资建议；新闻部分请注意「媒体转述」与「公司公告 / 官方接口」的区别。</p>
