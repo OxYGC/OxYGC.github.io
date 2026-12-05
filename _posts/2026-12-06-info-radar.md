@@ -179,7 +179,7 @@ description: "2026-12-06 00:00–00:04（北京时间）当日首跑：25 源成
 <summary>Product Hunt、App Store 与阮一峰周刊</summary>
 <p><strong>Product Hunt 榜（00:02 抓取，仅名称）</strong>：CybeDefend Open Source、Naksa、Molmo 3、Little Guard、Toat、DockDoor Pro、Notion Notetaker、ccdeck、Excalideo、Wispr Flow Canto-2、Clipjack、Automono、Catchy 2.0、SHOTCOUNT。feed 只给名称与链接，未逐个打开产品页核实。</p>
 <p><strong>App Store 中国区免费榜（00:02 抓取，前 10）</strong>：抖音商城、红果漫剧、红果短剧、抖省省、豆包、国家网络身份认证、汽水音乐、中国电信、中国移动、千问。榜单是接口原样，未展开分类与版本信息。</p>
-<p><strong>阮一峰</strong>：最新一期是<a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">《科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI》</a>，12-05 更新；前两期是第 421 期「AI 的疯狂造富」与第 420 期「最分心的一年」。</p>
+<p><strong>阮一峰</strong>：最新一期是<a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">《科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI》</a>，12-05 更新；前两期是第 421 期「AI 的疯狂造富」与第 420 期「最分心的一年」。</p>
 </details>
 
 <details>
