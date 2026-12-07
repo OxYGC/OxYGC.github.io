@@ -166,7 +166,7 @@ description: "2026-12-08 凌晨跑数：25 源成功 15、失败 10，保留 149
 <tr><td style="padding:7px 8px 7px 0;">crypto（11）</td><td style="padding:7px 8px 7px 0;">4 源 / 28 条：panews 15、theblock 12、fng 1、creleases 4 条均早于 2 天窗口</td><td style="padding:7px 0;color:#c0392b;">binance、exstatus、coingecko、cgmarkets、cmc、ethblog、coindesk（连接失败 / 超时）</td></tr>
 </tbody></table>
 <p style="font-size:12.5px;color:#6b7280;margin:10px 0 0;">合计 <code>149 条</code>（news 99 + deal 22 + crypto 28 + 手工补的 Gate.io 4 条另计）。25 个来源里 15 路出数、10 路异常；取数窗口 2026-12-08 00:02–00:35（北京时间）。<code>hackernews</code> 经 Algolia <code>front_page</code>；<code>github-trending</code> 计 16 个仓库；<code>creleases</code> 抓到 4 条但都早于 <code>--days 2</code> 窗口，按要求不塞进正文。</p>
-<p><strong>形态判断</strong>：10 路失败全部集中在境外 HTTPS 接口，报错为 TLS 握手失败 / 超时 / <code>000</code>；同一轮境内源（IT之家、IDCSpy、小众软件、alternative.me）正常。当前运行环境未配置可用代理，因此不据此判断这些站点本身不可用，也不把失败源的数据用旧值填充。</p>
+<p><strong>形态判断</strong>：10 路失败全部集中在境外 HTTPS 接口，报错为 TLS 握手失败 / 超时 / <code>000</code>；同一轮境内源（IT之家、IDCSpy、小众软件、alternative.me）正常。当前运行环境的出口代理不对这些域名放行，因此不据此判断这些站点本身不可用，也不把失败源的数据用旧值填充。</p>
 <p><strong>口径与边界</strong>：四步口径不变——取数（25 源，NDJSON 归一化）→ 验真（价格与截止回官方接口或原文，核不到就降观察并写「未核实」）→ 分级（值得 / 观察 / 过滤，宁严勿松）→ 落点（本地存档 + 本篇 Pages 稿）。边界：只收集与报告，不注册、不绑卡、不代领券、不下单；币圈不连钱包、不签名、不导私钥、不代充代提，不写买卖建议与目标价；产物内不出现钱包地址与带邀请返利参数的链接。</p>
 <p><strong>运行与计量</strong>：状态「部分成功」（取数 15/25 正常，Pages 已更新）；模型 <code>DeepSeek-V4.1-Flash</code>；本次任务的 token 与积分没有读取到平台的精确回传值，不编造具体数字，最终以平台账单为准；本轮取数产物 149 条、约 51 KB NDJSON。技能来源：通过 GitHub 仓库读取 <code>OxYGC/skills-manager-backup</code> 的 <code>info-task-gc/SKILL.md</code> 及 <code>references</code>、<code>scripts</code>，按该技能的 25 源清单、四步口径与边界执行；仓库读写通过既有 git 凭据与 <code>origin/main</code> 完成（当前环境未挂载名为 GitHub 的 MCP 连接器）。本篇是 2026-12-08 的首次运行。</p>
 </details>
