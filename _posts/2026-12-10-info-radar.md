@@ -179,7 +179,7 @@ description: "2026-12-10 凌晨稿：25 个来源 14 路出数、10 路异常，
 <tr><td>appstore</td><td>0</td><td style="color:#c0392b;">失败</td><td>t.me 预览页不可达，iOS 限免本轮不报</td></tr>
 </tbody></table>
 <p style="font-size:12.5px;color:#6b7280;margin:10px 0 0;">合计 <code>146 条</code>（news 70、deal 24、crypto 26、freebie 2，按原始赛道粗分）。25 个来源里 14 路出数、10 路异常、1 路时间窗外无新条目；取数窗口 2026-12-10 00:20–00:30（北京时间）。<code>github-trending</code> 计 13 个仓库；<code>fng</code> 取 2026-12-10 当日值 5。</p>
-<p><strong>运行与计量</strong>：状态「部分成功」（取数 14/25 正常，Pages 已同步）；模型 <code>DeepSeek-V4.1-Flash</code>；本次任务的 token 与积分没有读取到平台的精确回传值，不编造具体数字，最终以平台账单为准；本轮取数产物 146 条、约 48 KB NDJSON。技能来源：通过 GitHub 读取 <code>OxYGC/skills-manager-backup</code> 的 <code>info-task-gc/SKILL.md</code> 及 <code>references</code>、<code>scripts</code>，按该技能的 25 源清单、四步口径与边界执行；仓库读写通过既有 git 凭据与 <code>origin/main</code> 完成。本篇是 2026-12-10 当日稿，同日仅此一篇。</p>
+<p><strong>运行与计量</strong>：状态「部分成功」（取数 14/25 正常，Pages 已同步：本篇 <a href="https://oxygc.github.io/posts/info-radar-2026-12-10/">线上地址</a> 已回读 200，sitemap 已收录）；模型 <code>DeepSeek-V4.1-Flash</code>；本次任务的 token 与积分没有读取到平台的精确回传值，不编造具体数字，最终以平台账单为准；本轮取数产物 146 条、约 48 KB NDJSON。技能来源：通过 GitHub 读取 <code>OxYGC/skills-manager-backup</code> 的 <code>info-task-gc/SKILL.md</code> 及 <code>references</code>、<code>scripts</code>，按该技能的 25 源清单、四步口径与边界执行；仓库读写通过既有 git 凭据与 <code>origin/main</code> 完成。本篇是 2026-12-10 当日稿，同日仅此一篇。</p>
 </details>
 
 <p style="margin:28px 0 0;font-size:14px;color:#4b5158;">本节所有价格、折扣与截止时间均来自 2026-12-10 00:25–00:30 的官方接口实际返回；行情情绪为同日 00:26 的 alternative.me 单源，已在对应段落标明时点。价格随时可能变动，领取与下单前请以官方页面为准；新闻部分请注意「媒体转述」与「公司公告 / 官方接口」的区别。</p>
