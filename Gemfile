@@ -4,6 +4,9 @@ source "https://rubygems.org"
 
 gemspec
 
+# Ruby 3.4 no longer bundles bigdecimal, but liquid 4.x still requires it.
+gem "bigdecimal"
+
 group :test do
   gem "html-proofer", "~> 4.4"
 end
