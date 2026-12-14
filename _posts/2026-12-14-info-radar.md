@@ -74,12 +74,12 @@ description: "2026-12-14 午间更新（12:04–12:16 取数）：25 源 13 正�
 <tr><td><a href="https://store.steampowered.com/app/261550/">Mount &amp; Blade II: Bannerlord</a></td><td>¥248.00 → <strong>¥99.20</strong></td><td>-60%</td><td>12-18 01:00</td></tr>
 <tr><td><a href="https://store.steampowered.com/app/367520/">Hollow Knight</a></td><td>¥58.00 → <strong>¥29.00</strong></td><td>-50%</td><td style="color:#c0392b;font-weight:700;">12-15 02:00</td></tr>
 </tbody></table>
-<p><strong>怎么读</strong>：与凌晨榜相比，<strong>换掉了 Stuck On Me、Overcooked 等 3 条</strong>，新增 <strong>MELTY BLOOD: TYPE LUMINA（-90%）</strong>，《Resident Evil Requiem》回到 -43% 档。短档仍是 Project Zomboid、Silksong、Hollow Knight 三款，距离 12-15 02:00 约 13 小时。IT之家 12-14 03:04 的另一条<a href="https://www.ithome.com/1/041/391.htm">消息</a>称 <strong>Steam 2026 冬季特卖 12-18 开启</strong>，也就是说这轮长档收在 12-18 02:00、冬季特卖当天接档，别把两档当成同一场。折扣价不等于历史最低。核实于 2026-12-14 12:14（Steam 官方接口）。</p>
+<p><strong>怎么读</strong>：与凌晨榜相比，<strong>换掉了 Stuck On Me、Overcooked 等 3 条</strong>，新增 <strong>MELTY BLOOD: TYPE LUMINA（-90%）</strong>，《Resident Evil Requiem》回到 -43% 档。短档仍是 Project Zomboid、Silksong、Hollow Knight 三款，距离 12-15 02:00 约 13 小时。IT之家 12-14 11:04 的另一条<a href="https://www.ithome.com/1/041/391.htm">消息</a>称 <strong>Steam 2026 冬季特卖 12-18 开启</strong>，也就是说这轮长档收在 12-18 02:00、冬季特卖当天接档，别把两档当成同一场。折扣价不等于历史最低。核实于 2026-12-14 12:14（Steam 官方接口）。</p>
 </details>
 
 <details open>
 <summary><strong>豆包手机系统级智能体服务今晚下线：努比亚 M153 与 NaviX Ultra 两款机型受影响</strong> ｜ <span style="color:#c0392b;font-weight:700;">今晚</span> ｜ 先备份流程</summary>
-<p>IT之家 12-14 02:47（北京时间）报道，豆包手机的系统级智能体服务官宣<strong>今晚下线</strong>，点名受影响机型为努比亚 M153 与 NaviX Ultra 两款。</p>
+<p>IT之家 12-14 10:47（北京时间）报道，豆包手机的系统级智能体服务官宣<strong>今晚下线</strong>，点名受影响机型为努比亚 M153 与 NaviX Ultra 两款。</p>
 <table>
 <thead><tr><th style="text-align:left;">项目</th><th style="text-align:left;">原文能确认的信息</th></tr></thead>
 <tbody>
@@ -98,9 +98,9 @@ description: "2026-12-14 午间更新（12:04–12:16 取数）：25 源 13 正�
 <thead><tr><th style="text-align:left;">条目</th><th style="text-align:left;">关键信息</th><th style="text-align:left;">来源</th></tr></thead>
 <tbody>
 <tr><td><a href="https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/">AI agent cracks HDMI's HDCP 2.x encryption</a></td><td>HN 484 分 / 164 评；称用 303 个显示器型号的私钥完成破解，属研究披露，不代表消费级可复现</td><td>HN 12-12 21:18 UTC</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/438.htm">微信方言语音转文字</a></td><td>官宣支持方言语音转文字，识别覆盖全国 171 个城市或地区</td><td>IT之家 12-14 03:49</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/438.htm">微信方言语音转文字</a></td><td>官宣支持方言语音转文字，识别覆盖全国 171 个城市或地区</td><td>IT之家 12-14 11:49</td></tr>
 <tr><td><a href="https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">科技爱好者周刊（第 423 期）</a></td><td>主题「密码学发生了什么事」，与今天的 Dropbear、HDCP 两条安全新闻正好同题</td><td>阮一峰 12-14 03:15 UTC</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/392.htm">谷歌 Antigravity 被曝「硬盘杀手」</a></td><td>称 10 分钟狂写 1TB，属用户反馈与媒体报道，官方未回应</td><td>IT之家 12-14 03:05</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/392.htm">谷歌 Antigravity 被曝「硬盘杀手」</a></td><td>称 10 分钟狂写 1TB，属用户反馈与媒体报道，官方未回应</td><td>IT之家 12-14 11:05</td></tr>
 </tbody></table>
 <p><strong>怎么读</strong>：HDCP 那条的分数高，但「用 303 个显示器私钥破解」是研究条件下的结论，别当成「HDMI 加密已废」；微信方言转文字是产品能力更新，对做语音输入 / 转写的人有参考价值；Antigravity 的写盘问题只有媒体转述，真要用先在测试盘跑。核实于 2026-12-14 12:20（HN Algolia、IT之家 RSS、阮一峰 RSS）。</p>
 </details>
@@ -142,16 +142,16 @@ description: "2026-12-14 午间更新（12:04–12:16 取数）：25 源 13 正�
 <table>
 <thead><tr><th style="text-align:left;">条目</th><th style="text-align:left;">关键信息</th><th style="text-align:left;">来源时间（北京时间）</th></tr></thead>
 <tbody>
-<tr><td><a href="https://www.panewslab.com/zh/articles/01a27016-5f46-764e-b49a-ed1cc5b50afc">比特币现货 ETF 单周净流入 5.71 亿美元</a></td><td>终结连续六周净流出；美国现货加密 ETF 合计约 4.933 亿美元</td><td>12-14 03:10</td></tr>
-<tr><td>以太坊现货 ETF 净流出 2178 万美元</td><td>连续十一周净流出</td><td>12-14 03:11</td></tr>
-<tr><td>SOL 现货 ETF 净流出 1481 万美元</td><td>连续三周净流出</td><td>12-14 03:12</td></tr>
-<tr><td>XRP 现货 ETF 净流出 3169 万美元</td><td>创历史第三高单周净流出</td><td>12-14 03:13</td></tr>
+<tr><td><a href="https://www.panewslab.com/zh/articles/01a27016-5f46-764e-b49a-ed1cc5b50afc">比特币现货 ETF 单周净流入 5.71 亿美元</a></td><td>终结连续六周净流出；美国现货加密 ETF 合计约 4.933 亿美元</td><td>12-14 11:10</td></tr>
+<tr><td>以太坊现货 ETF 净流出 2178 万美元</td><td>连续十一周净流出</td><td>12-14 11:11</td></tr>
+<tr><td>SOL 现货 ETF 净流出 1481 万美元</td><td>连续三周净流出</td><td>12-14 11:12</td></tr>
+<tr><td>XRP 现货 ETF 净流出 3169 万美元</td><td>创历史第三高单周净流出</td><td>12-14 11:13</td></tr>
 <tr><td><a href="https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033">Hylo 被盗 520 万美元</a></td><td>Solana 协议约 12 秒被取走约 520 万美元，攻击者约 40 分钟后链上留言「gg no re」</td><td>12-13 00:12</td></tr>
 <tr><td><a href="https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016">Ledger 确认旧版缺陷</a></td><td>Bitcoin app 旧版本存在缺陷，受影响 Taproot 用户应迁移资金；版本门槛以 Ledger 公告为准</td><td>12-12 13:40</td></tr>
 <tr><td><a href="https://www.theblock.co/news/markets/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455073">Saylor 暗示继续买入</a></td><td>Strategy 本季 STRC 回购超 20 亿美元</td><td>12-14 03:49</td></tr>
 <tr><td><a href="https://www.theblock.co/news/markets/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455065">被制裁俄企 A7 的 100 亿美元 USDT 通道</a></td><td>FT 报道称以莫斯科现金换取 USDT</td><td>12-14 01:01</td></tr>
-<tr><td>比特币区块 980,072 处理 11,423 笔交易</td><td>为史上第二多的交易数</td><td>12-14 03:49</td></tr>
-<tr><td><a href="https://www.panewslab.com/zh/articles/01a27016-5f46-764e-b49a-ed1cc5b50afc">韩国《数字资产基本法》意见书</a></td><td>韩国区块链协会建议韩元稳定币更重视偿还能力而非银行持股</td><td>12-14 04:03</td></tr>
+<tr><td>比特币区块 980,072 处理 11,423 笔交易</td><td>为史上第二多的交易数</td><td>12-14 11:49</td></tr>
+<tr><td><a href="https://www.panewslab.com/zh/articles/01a27016-5f46-764e-b49a-ed1cc5b50afc">韩国《数字资产基本法》意见书</a></td><td>韩国区块链协会建议韩元稳定币更重视偿还能力而非银行持股</td><td>12-14 12:03</td></tr>
 </tbody></table>
 <p><strong>怎么读</strong>：BTC ETF 单周转正与 ETH / SOL / XRP 继续流出是同时发生的，不能简化成「资金回来了」；Hylo 是已发生的链上事件，赔付与根因以协议方公告为准。Ledger 这条关键在版本门槛，本篇没有拿到官方公告原文，受影响用户请直接查官方公告。行情只有二手快照，本篇不据此给任何买卖建议。核实于 2026-12-14 12:16（PANews 与 TheBlock RSS）。</p>
 </details>
@@ -203,15 +203,15 @@ description: "2026-12-14 午间更新（12:04–12:16 取数）：25 源 13 正�
 <table>
 <thead><tr><th style="text-align:left;">条目</th><th style="text-align:left;">关键信息</th><th>时间（北京时间）</th></tr></thead>
 <tbody>
-<tr><td><a href="https://www.ithome.com/1/041/386.htm">微软全球服务中断</a></td><td>印度靛蓝航空因此取消约 270 个航班</td><td>12-14 02:35</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/438.htm">微信方言语音转文字</a></td><td>识别覆盖全国 171 个城市或地区</td><td>12-14 03:49</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/469.htm">荣耀 HONOR Life Watch H3</a></td><td>腕式电子血压计，气泵式检测，国补价 1274.15 元</td><td>12-14 04:09</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/395.htm">恒大汽车正式从港股退市</a></td><td>超 99% 市值蒸发，负债约为资产 180 倍</td><td>12-14 03:12</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/394.htm">RISC-V 长风 1 号</a></td><td>恒一纪元称 SPECint 2006 超 25/GHz</td><td>12-14 03:06</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/440.htm">蔚来 ET5T 官图</a></td><td>12 月 19 日 NIO Day 发布</td><td>12-14 03:52</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/397.htm">辛顿：大型银行很可能被 AI 攻陷</a></td><td>属个人公开判断，不是研究报告</td><td>12-14 03:31</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/382.htm">思科 OpenDNS 停止比利时服务</a></td><td>12-17 起停止在比利时提供服务</td><td>12-14 02:31</td></tr>
-<tr><td><a href="https://www.ithome.com/1/041/361.htm">贾跃亭谈车企生存</a></td><td>称未来三年 95% 车企可能消失</td><td>12-14 02:25</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/386.htm">微软全球服务中断</a></td><td>印度靛蓝航空因此取消约 270 个航班</td><td>12-14 10:35</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/438.htm">微信方言语音转文字</a></td><td>识别覆盖全国 171 个城市或地区</td><td>12-14 11:49</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/469.htm">荣耀 HONOR Life Watch H3</a></td><td>腕式电子血压计，气泵式检测，国补价 1274.15 元</td><td>12-14 12:09</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/395.htm">恒大汽车正式从港股退市</a></td><td>超 99% 市值蒸发，负债约为资产 180 倍</td><td>12-14 11:12</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/394.htm">RISC-V 长风 1 号</a></td><td>恒一纪元称 SPECint 2006 超 25/GHz</td><td>12-14 11:06</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/440.htm">蔚来 ET5T 官图</a></td><td>12 月 19 日 NIO Day 发布</td><td>12-14 11:52</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/397.htm">辛顿：大型银行很可能被 AI 攻陷</a></td><td>属个人公开判断，不是研究报告</td><td>12-14 11:31</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/382.htm">思科 OpenDNS 停止比利时服务</a></td><td>12-17 起停止在比利时提供服务</td><td>12-14 10:31</td></tr>
+<tr><td><a href="https://www.ithome.com/1/041/361.htm">贾跃亭谈车企生存</a></td><td>称未来三年 95% 车企可能消失</td><td>12-14 10:25</td></tr>
 </tbody></table>
 <p><strong>怎么读</strong>：微软中断这条只有 IT之家转述，受影响面与恢复时间以微软状态页为准；恒大退市是已发生事实，但「负债约为资产 180 倍」是媒体换算，别当审计数字。核实于 2026-12-14 12:16（IT之家 RSS 标题与时间）。</p>
 </details>
