@@ -143,7 +143,7 @@ description: "2026-12-19 当日唯一一份，00:05–00:20 取数：13 个来�
   <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
     <p>两处弱点叠加：<code>init_config()</code> 把用户提交的 MySQL/MariaDB 连接参数写进 <code>wwwroot/inc/secret.php</code>，<strong>不做转义</strong>，于是可以往配置文件里注入 PHP 代码；同时它不检查该文件是否已有内容，特定条件下能<strong>覆盖</strong>已存在的配置。NVD 描述里写的是「未认证远程代码执行」，CVSS 3.1 给到 9.9，向量 <code>PR:L</code>——描述与向量在「是否需要认证」上口径不完全一致，按更严的那条做假设。</p>
     <p>还开着安装器（<code>install.php</code>）的 RackTables 一律先删或改名，这条比升版本更快。修复提交在 <code>RackTables/racktables@a3aa825</code>，打过这个 commit 的版本即可。</p>
-    <p style="font-size:12.5px;color:#6b7280;"><a href="https://github.com/RackTables/racktables/commit/a3aa825f0689b1ac61b363024d46b217b132b83d">修复 commit</a> ｜ <a href="http://www.openwall.com/lists/oss-security/2026/12/17/11">oss-security 12-17 原文</a> ｜ 核实于 12-19 00:19（NVD API 原文 + commit 链接；未复现）</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://github.com/RackTables/racktables/commit/a3aa825f0689b1ac61b363024d46b217b132b83d">修复 commit</a> ｜ <a href="https://www.openwall.com/lists/oss-security/2026/12/17/11">oss-security 12-17 原文</a> ｜ 核实于 12-19 00:19（NVD API 原文 + commit 链接；未复现）</p>
   </div>
 </details>
 
