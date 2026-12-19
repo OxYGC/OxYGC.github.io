@@ -236,4 +236,4 @@ description: "2026-12-20 当日唯一一份：13 个来源 11 正常 / 2 异常�
 <p style="font-size:13px;color:#6b7280;"><strong>边界声明</strong>：雷达只收集、验证、报告，绝不代为注册、绑卡、领券、下单；不转载兑换码，不连钱包、不签名、不给买卖建议与目标价。</p>
 </details>
 
-<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行：模型 <code>DeepSeek-V4.1-Flash</code>；Token 用量为会话估算（输入约 19.6 万 / 输出约 2.3 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：成功（Markdown 生成 → <code>_posts/</code> 新建 → 推送 GitHub → IM 通知）。发布与 IM 通知回执见同日通知。</p>
+<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行：模型 <code>DeepSeek-V4.1-Flash</code>；Token 用量为会话估算（输入约 19.6 万 / 输出约 2.3 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：成功（Markdown 生成 → <code>_posts/</code> 新建 → 推送 GitHub）。IM 通知本轮未送达：飞书用户身份缺 <code>im:message.send_as_user</code> 授权，企业微信机器人消息权限已过期；授权入口见同日交付说明。</p>
