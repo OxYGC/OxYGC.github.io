@@ -1,18 +1,131 @@
 ---
-title: "资讯雷达 2026-12-19（凌晨版）｜Immich 4.0 发布、Mitel MiCollab 未授权 RCE 10.0、Perfex CRM 反序列化、Win11 更新翻车"
+title: "资讯雷达 2026-12-19（午间更新版）｜Apache Pinot 三个 9.8、PHP mod_php 9.2、Redis 签名密钥轮换、Steam 两款喜加一"
 author: OxYGC
 date: 2026-12-19 00:20:00 +0800
+last_modified_at: 2026-12-19 12:08:00 +0800
 permalink: /posts/info-radar-2026-12-19/
 categories: [Info, Deals, Dev]
-tags: [资讯雷达, 安全漏洞, Immich, Mitel, Perfex, SpamAssassin, Windows11, Steam, Epic限免, 币圈]
-description: "2026-12-19 当日唯一一份，00:05–00:20 取数：13 个来源里 10 源正常、3 源异常，取回 183 条、去重后 165 条。Mitel MiCollab 未授权命令注入与 Perfex CRM 反序列化都是 10.0、SpamAssassin spamd 可被远程打瘫；Immich 跳到 4.0、图库扫描快 14 倍；Epic 今天送 PlateUp!；🔥 3 / ⭐ 5 / 👀 10。"
+tags: [资讯雷达, 安全漏洞, ApachePinot, PHP, Redis, HMRC, Immich, Steam, Epic限免, 币圈]
+description: "2026-12-19 当日唯一一份文件的第二次就地更新：00:05–00:20 首轮 + 11:55–12:05 午间轮，13 个来源里 10 正常 / 3 异常，午间轮取回 205 条、去重 191 条。新增 Apache Pinot 认证绕过等三个 9.8、PHP apache2handler 9.2、Redis APT 签名密钥被轮换、HMRC 850 万人数据泄露；Steam 两款限免、Epic 下架幻兽帕鲁。"
 ---
 
-本篇是 2026-12-19 的**当日唯一一份**（凌晨版）。取数窗口 **00:05–00:20（北京时间）**：13 个来源里 **10 源正常、3 源异常**，合计取回 **183 条**，按标题去重后 **165 条**，最后留下 **🔥 3 / ⭐ 5 / 👀 10**。
+本篇是 2026-12-19 的**当日唯一一份**：00:05–00:20 首轮取数，11:55–12:05 午间复跑后**就地更新**，不新开文件。两轮都是 13 个来源、10 源正常 / 3 源异常；首轮取回 183 条、去重 165 条，午间轮取回 205 条、去重 191 条。分级上，凌晨是 **🔥 3 / ⭐ 5 / 👀 10**，午间**新增 🔥 2 / ⭐ 3 / 👀 4**，新增内容集中在下面的「午间更新」。
 
-今天最该看的是三张 10.0 的安全单：**Mitel MiCollab 的 NuPoint 组件不用登录就能执行命令**、**Perfex CRM 把「记住我」cookie 直接丢进 PHP 的 `unserialize()`**、**SpamAssassin 的 spamd 在开 SSL 时能被单个连接打瘫**。自建相册这边是另一条线：昨天刚因 ExifTool 漏洞发了 3.4.3，今天直接跳到 **Immich 4.0**，图库扫描改用 Rust 重写。
+凌晨那批的线索仍然成立：三张 10.0 的安全单（Mitel MiCollab 未授权 RCE、Perfex CRM 反序列化、SpamAssassin spamd 可被打瘫），加上 Immich 直接跳到 **4.0**、图库扫描改用 Rust 重写。午间这一轮又压上来三张 9.8（Apache Pinot）和一张 9.2（PHP mod_php），性质比凌晨那批更偏「中间件存量部署」。
 
-## 值得看（8）
+## 午间更新（12:05）
+
+<p>这一轮复跑同一批来源：<code>ithome</code> 40 / <code>hn</code> 30 / <code>lobsters</code> 25 / <code>nvd</code> 30（其中 ≥9.0 有 22 条）/ <code>steam</code> 35 / <code>producthunt</code> 25 / <code>appinn</code> 10 / <code>fng</code> 5 / <code>ruanyifeng</code> 3 / <code>epic</code> 2，合计 <strong>205 条</strong>、去重 <strong>191 条</strong>；<code>v2ex</code>、<code>github-trending</code>、<code>oss-sec</code> 仍是 0 条，原因与凌晨一致。凌晨那 7 张长卡保留不动，下面是本轮新增。</p>
+
+<div style="border:1px solid #e3e6ea;border-radius:10px;padding:16px 18px;background:#fbfcfd;margin:0 0 28px;">
+<strong style="font-size:15px;">午间新增行动清单</strong>
+<table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:14px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:6px 8px 6px 0;width:17%;">时点</th><th style="padding:6px 8px 6px 0;">条目</th><th style="padding:6px 8px 6px 0;">动作</th><th style="padding:6px 8px 6px 0;">去哪</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">今天</td>
+<td style="padding:9px 8px 9px 0;"><strong>PHP apache2handler 9.2</strong></td>
+<td style="padding:9px 8px 9px 0;">升 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1；PHP-FPM 与 PHP-CGI 不受影响</td>
+<td style="padding:9px 8px 9px 0;">PHP 安全公告</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">今天</td>
+<td style="padding:9px 8px 9px 0;"><strong>Apache Pinot 三个 9.8</strong></td>
+<td style="padding:9px 8px 9px 0;">升 1.6.1；升级不会轮换旧管理员密码，controller / broker / server 三条记录要手工改</td>
+<td style="padding:9px 8px 9px 0;">Apache Pinot 公告</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">今天</td>
+<td style="padding:9px 8px 9px 0;"><strong>Redis APT 签名密钥</strong></td>
+<td style="padding:9px 8px 9px 0;">删旧 key 装新 key；<code>NO_PUBKEY</code> 是旧 key 失效，不是镜像坏了</td>
+<td style="padding:9px 8px 9px 0;">Redis 安装文档</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">12-21 00:00</td>
+<td style="padding:9px 8px 9px 0;"><strong>Steam 喜加一 ×2</strong></td>
+<td style="padding:9px 8px 9px 0;">《Vampire Party》国区 0 元（原价 ¥6）；《The Holiday Express》DLC 免本体</td>
+<td style="padding:9px 8px 9px 0;">Steam 商店</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;">现在</td>
+<td style="padding:9px 8px 9px 0;"><strong>Epic 下架《幻兽帕鲁》</strong></td>
+<td style="padding:9px 8px 9px 0;">已购用户退款并保留游戏；页面显示「即将推出」，别在第三方站补票</td>
+<td style="padding:9px 8px 9px 0;">Epic 商店</td></tr>
+<tr>
+<td style="padding:9px 8px 9px 0;">持续</td>
+<td style="padding:9px 8px 9px 0;"><strong>HMRC 850 万人数据泄露</strong></td>
+<td style="padding:9px 8px 9px 0;">对个人没有补救动作；收到自称英国税务署的电话 / 短信 / 邮件一律不点不回复</td>
+<td style="padding:9px 8px 9px 0;">ICO 谴责函</td></tr>
+</tbody></table>
+</div>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">Apache Pinot 一次三个 9.8：认证绕过、固定初始密码、Protobuf 反序列化 ｜ <span style="color:#c0392b;">1.6.1 已修</span> ｜ <span style="color:#6b7280;">升级不换旧密码</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p>三条都是 9.8，指向同一批 1.6.0 及以前的部署：</p>
+    <p><strong>① CVE-2026-136456（1.0.0–1.6.0）</strong>：broker 启用 ZooKeeper Basic Auth 时，broker 管理接口存在认证绕过。能摸到该接口的调用方不需要 Pinot 凭据，就能读实例标签等运行元数据，还能改 broker 的运行日志级别。</p>
+    <p><strong>② CVE-2026-138351（0.11.0–1.6.0）</strong>：控制器在空用户库初始化时使用<strong>固定 bootstrap 密码</strong>（当操作员没写 <code>access.control.init.password</code>），controller / broker / server 三个管理员记录同一口令。能访问任一未改密记录的人直接拿到管理员权限。</p>
+    <p><strong>③ CVE-2026-138352（1.2.0–1.6.0）</strong>：Protobuf codegen 解码器允许实时表配置从<strong>不可信方可写的位置</strong>选 JAR，表初始化时以 Pinot Server 的 OS 权限执行代码。如果 Controller 管理 API 可达且允许匿名写表 / 段，远程无凭据也能打。</p>
+    <p>同批还有 9.1 的 <strong>CVE-2026-148701</strong>（0.10.0–1.6.0，部分单阶段 server gRPC 查询可绕过 broker 策略直接调 Groovy）以及 9.1/9.2 若干。修复版统一是 <strong>1.6.1</strong>（2026-12-16 发布）。</p>
+    <p><strong>两个坑</strong>：升级<strong>不会</strong>轮换已经存在的管理员密码，得手工改三条记录；用 Protobuf codegen 的，要先在每个消费 Server 上配 <code>pinot.protobuf.codegen.decoder.allowed.jar.locations</code>（只放可信管理员可写的目录），这个属性在 1.6.0 上不生效。升不了就先把 Controller 管理面收到内网并强制认证，禁掉匿名表 / 段写入。</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://lists.apache.org/thread/mtnd0bzpq2r2qkfx05n6r78m59r0xgst">Apache Pinot 公告</a> ｜ <a href="https://github.com/apache/pinot/pull/20370">修复 PR #20370</a> ｜ 核实于 12-19 12:00（NVD API 原始描述 + 修复版本号；未复现）</p>
+  </div>
+</details>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">PHP 以 Apache 模块运行时的内存破坏（9.2）｜ <span style="color:#c0392b;">abort 的 include 把 VM 栈搞坏</span> ｜ <span style="color:#6b7280;">FPM / CGI 不受影响</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p>CVE-2026-150630：PHP 作为 <strong>apache2handler</strong> 运行时，如果被 <code>virtual()</code> 或服务端包含引入的脚本因致命错误、超时，或在未开 <code>ignore_user_abort</code> 时因客户端断开而中止，<strong>外层脚本仍会继续执行</strong>。此时共享变量与 VM 栈处于非法状态，外层脚本可能读到已释放的值或越界写。能触发这种 abort 的远程攻击者可以让 worker 崩溃、泄露进程内存，或以 Apache worker 权限执行任意代码。</p>
+    <p>影响版本：8.2.* &lt; 8.2.37、8.3.* &lt; 8.3.38、8.4.* &lt; 8.4.29、8.5.* &lt; 8.5.14、8.6.* &lt; 8.6.1。<strong>PHP-FPM 与 PHP-CGI 不在影响范围</strong>，这条只打还在用 mod_php 的老部署。</p>
+    <p><strong>动作</strong>：先确认运行方式（<code>apachectl -M | grep php</code>，或 phpinfo 的 Server API），是 apache2handler 就按自己的分支升到对应修复版；短期升不了的，把公网暴露面先排优先级——这类漏洞的入口是「能触发 include 中止」的请求，不是所有站点都可打。</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r">PHP 安全公告 GHSA-q3c8-9r63-7m6r</a> ｜ 核实于 12-19 12:00（NVD API 原始描述与版本区间；未复现）</p>
+  </div>
+</details>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">Redis 确认 GitHub 被入侵：签名密钥已轮换，装官方源的机器会报 NO_PUBKEY ｜ <span style="color:#c0392b;">本月第三起 CI 供应链事件</span> ｜ <span style="color:#6b7280;">26 个客户库备份外泄</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p>Redis 12-16 确认：攻击者先拿下一个<strong>第三方测试结果服务</strong>的访问密钥，再用两名 Redis 工程师被劫持的 GitHub token，在 12-14 18:45–19:00 UTC 往至少 9 个公开仓库推了 27 个提交（1 个 <code>echo hi</code> 探针 + 26 个 secrets dump），分支推完即删。</p>
+    <p>恶意 workflow 用 GitHub Actions 的 <code>toJSON(secrets)</code> 把 job 可见的全部 secret 序列化成一个字符串，涉及 AWS / EC2 凭据、GitHub App 私钥、AI API token、crates.io 发布 token，以及存放 APT 签名私钥的构建环境。Redis 12-15 在 208 个仓库禁用 Actions，12-16 18:00 UTC <strong>换掉 Open Source 签名密钥</strong>，并新发独立的 APT / RPM key（在 AWS KMS 生成，私钥不再放在 CI runner 里）。26 个入门级客户库的备份被复制，外泄 8.4MB。</p>
+    <p><strong>装 <code>packages.redis.io</code> 的机器今天就要处理</strong>：从 keyring 删旧 key、按官方文档装新 key，否则下一次 <code>apt-get update</code> / <code>yum install</code> 会报 <code>NO_PUBKEY</code>——那是旧 key 失效，不是镜像坏了。Redis 说没发现被篡改的包 / 客户端 / 镜像，但结论基于日志复核，不是密码学保证，所以照轮换后的流程走。</p>
+    <p><strong>CI 侧自查三条</strong>：有没有 job 用 <code>toJSON(secrets)</code> 或通配方式把 secret 整个 dump；写权限是不是按仓库 / 按 job 收敛；单个真人账号能不能推一个 workflow 就触达组织全部的 secret。同月 HashiCorp（12-05）和 bex-co/bex（12-15）是同型事件，这不是 Redis 一家的问题。</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key">事件时间线（含 SOCRadar / Aikido / BleepingComputer 出处）</a> ｜ 核实于 12-19 12:02（读了确认时间、轮换时间与影响面；未独立验证 Redis 官方公告页）</p>
+  </div>
+</details>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">英国税务署 HMRC 被利用 6 年前的 WebLogic 漏洞，850 万人数据被拿走且未通知 ｜ <span style="color:#c0392b;">ICO 12-18 谴责</span> ｜ <span style="color:#6b7280;">CVE-2017-10271</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p>英国信息委员会（ICO）12-18 谴责 HMRC：该机构 2023-03 就知道一台服务器上存在 Oracle WebLogic 的 <strong>CVE-2017-10271</strong>，判断「马上要迁出这个机房、风险可接受」而没有修；迁移延期后，同年攻击者利用该漏洞进入系统，HMRC 没有检测到，数据被<strong>多次</strong>取走，攻击者活动至少持续到 2023-10-25。2024-01 才由英国 NCSC 通知。</p>
+    <p>被拿走的是呼叫中心记录里的姓名、地址和联系时间，涉及 <strong>850 万人</strong>，至今未逐一通知。ICO 认定这起泄露「本可避免」，HMRC 违反了数据保护法；HMRC 表示接受结论，称没有客户账户被访问、没有发现财务损失。</p>
+    <p><strong>对读者的实际动作只有一条</strong>：这类事件之后会跟着「税务退款 / 账户异常」的钓鱼。HMRC 明确说不会因此联系用户，收到自称 HMRC 的电话、短信、邮件，不回复、不点链接、不给个人信息。对运维的教训更直接：<strong>「等迁移再修」在迁移延期时就是裸奔</strong>，高危洞按 14 / 30 天窗口修，别拿迁移计划当豁免。</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">The Record 原文（含 ICO 谴责函要点）</a> ｜ 核实于 12-19 12:03（读了时间线、CVE 编号与影响人数；未打开 ICO 原始 PDF）</p>
+  </div>
+</details>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">Steam 两款喜加一、2077 补进折扣表、Epic 下架《幻兽帕鲁》 ｜ <span style="color:#c0392b;">Vampire Party 到 12-21 00:00</span> ｜ <span style="color:#6b7280;">不代领、不转兑换码</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p><strong>① Vampire Party</strong>（poncle，《吸血鬼幸存者》团队）：12-18 上架的 4 人 3D 派对游戏，国区原价 <strong>¥6</strong>，首发限免 48 小时，<strong>12-21 00:00（北京时间）前</strong>在商店页点「添加到账户」即可永久保留。目前仅英文界面，支持本地同屏、在线联机与 Steam 远程同乐。<a href="https://store.steampowered.com/app/5711280/Vampire_Party/?l=schinese">商店页</a></p>
+    <p><strong>② Train Simulator Classic DLC《The Holiday Express》</strong>：商店页标着「需要本体」，但官方说明<strong>无需购买本体也能独立游玩</strong>，领取后直接入库。本体正在冬季特卖 -80%（¥21.6），截止 2027-01-05。<a href="https://store.steampowered.com/app/222621/The_Holiday_Express/">商店页</a></p>
+    <p><strong>③ 更正凌晨那处读数</strong>：00:11 的 <code>specials</code> 只有 10 条、没有《赛博朋克 2077》；12:03 复跑时它以 <strong>¥89.4（-70%）</strong>出现在同一接口，截止仍是 2027-01-05 02:00。说明是接口分批返回，不是下架——以 12:03 读数为准，补进上面的折扣表。</p>
+    <p><strong>④ Epic 下架《幻兽帕鲁》</strong>：Epic 称「自身操作失误」导致无法兑现与《堡垒之夜》的联动奖励，已把游戏从商店下架（页面显示「即将推出」）；<strong>在可购买期间买过的玩家退款并免费保留游戏</strong>，联动皮肤取消，重返时间未公布。</p>
+    <p style="font-size:12.5px;color:#6b7280;">IT之家 12-19 03:30 / 03:42 / 02:36 ｜ <a href="https://www.ithome.com/1/044/411.htm">Vampire Party</a> ｜ <a href="https://www.ithome.com/1/044/413.htm">The Holiday Express</a> ｜ <a href="https://www.ithome.com/1/044/401.htm">幻兽帕鲁下架</a> ｜ Steam 官方接口复核于 12:03（价格与截止时间戳）</p>
+  </div>
+</details>
+
+<details>
+<summary><strong>午间只进观察的 5 条（附原因）</strong></summary>
+<table style="width:100%;border-collapse:collapse;font-size:13.5px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:6px 8px 6px 0;width:34%;">条目</th><th style="padding:6px 8px 6px 0;">为什么只进观察</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>Wasmtime Cranelift 整数回绕（9.8）</strong><br><span style="color:#8a9099;font-size:12px;">CVE-2026-147383 / 147386，12-17 发布</span></td><td style="padding:8px 8px 8px 0;">只在你于服务端跑<strong>不可信</strong> Wasm 时才够得上 9.8：超大函数帧让 spill slot 偏移回绕，进而内存破坏。修复在 PR #15567，crates.io 当前稳定版 51.0.2，先确认你的版本包含该提交。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>WordPress RSVPMaker ≤ 12.3.7（9.8）</strong><br><span style="color:#8a9099;font-size:12px;">CVE-2026-110683</span></td><td style="padding:8px 8px 8px 0;">缺权限校验，未登录即可改任意 option，把默认注册角色改成 administrator 再开注册就能接管站点。只在装了该插件时相关；NVD 未给明确修复版本，先停用等更新。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>Gemini Helium 跑分追平 Opus 5.5</strong><br><span style="color:#8a9099;font-size:12px;">IT之家 12-19 02:15，HN 636 分</span></td><td style="padding:8px 8px 8px 0;">只有转述（称成本约 1/3），没有独立评测、没有 API 价格页；分数口径不明，不当结论用。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>CockroachDB 新版本转闭源</strong><br><span style="color:#8a9099;font-size:12px;">HN 260 分，官方 blog</span></td><td style="padding:8px 8px 8px 0;">读了官方「源码保护」说明，老版本仍开源；对已经在跑的部署没有当日动作，只影响选型。</td></tr>
+<tr><td style="padding:8px 8px 8px 0;"><strong>Git 准备 3.0</strong><br><span style="color:#8a9099;font-size:12px;">Lobsters 24 分</span></td><td style="padding:8px 8px 8px 0;">只有邮件列表讨论与版本号话题，没有发布日期和破坏性变更清单，现在没有可执行动作。</td></tr>
+</tbody></table>
+</details>
+
+## 凌晨值得看（8）
 
 <div style="border:1px solid #e3e6ea;border-radius:10px;padding:16px 18px;background:#fbfcfd;margin:0 0 28px;">
 <strong style="font-size:15px;">行动清单（按紧急度排序）</strong>
@@ -53,7 +166,7 @@ description: "2026-12-19 当日唯一一份，00:05–00:20 取数：13 个来�
 <tr style="border-bottom:1px solid #eef0f2;">
 <td style="padding:9px 8px 9px 0;">2027-01-05 02:00</td>
 <td style="padding:9px 8px 9px 0;"><strong>Steam 跨年大促</strong></td>
-<td style="padding:9px 8px 9px 0;">双人成行 ¥39.6、星露谷 ¥28.8、RDR2 ¥69.75、2077 未在本轮接口、黑神话 ¥187.6</td>
+<td style="padding:9px 8px 9px 0;">双人成行 ¥39.6、星露谷 ¥28.8、RDR2 ¥69.75、赛博朋克 2077 ¥89.4（12:03 补入）、黑神话 ¥187.6</td>
 <td style="padding:9px 8px 9px 0;">Steam 商店</td></tr>
 <tr>
 <td style="padding:9px 8px 9px 0;">2027-01-21</td>
@@ -74,7 +187,7 @@ description: "2026-12-19 当日唯一一份，00:05–00:20 取数：13 个来�
 <tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">博德之门 3</td><td style="padding:6px 8px 6px 0;color:#1a7f37;font-weight:700;">¥174.20</td><td style="padding:6px 8px 6px 0;">-35%</td><td style="padding:6px 8px 6px 0;">¥268.00</td><td style="padding:6px 8px 6px 0;color:#c0392b;">01-05</td></tr>
 <tr><td style="padding:6px 8px 6px 0;">黑神话：悟空</td><td style="padding:6px 8px 6px 0;color:#1a7f37;font-weight:700;">¥187.60</td><td style="padding:6px 8px 6px 0;">-30%</td><td style="padding:6px 8px 6px 0;">¥268.00</td><td style="padding:6px 8px 6px 0;color:#c0392b;">01-05</td></tr>
 </tbody></table>
-<p style="font-size:12.5px;color:#6b7280;margin:10px 0 2px;">另有 GTA V 增强版 ¥74.50（-50%）、Sons Of The Forest ¥29.16（-73%），同样 01-05 02:00 截止。本轮接口的 specials 只有 10 条，<strong>2077 不在这一批里</strong>，昨天那行价格今天没有复现，按接口读数为准。<a href="https://store.steampowered.com/specials?cc=cn&amp;l=schinese">Steam 中国区特惠页</a> ｜ 核实于 12-19 00:11（官方 <code>featuredcategories</code> 接口，UTC 折算）</p>
+<p style="font-size:12.5px;color:#6b7280;margin:10px 0 2px;">另有 GTA V 增强版 ¥74.50（-50%）、Sons Of The Forest ¥29.16（-73%），同样 01-05 02:00 截止。00:11 那轮接口的 specials 只有 10 条，<strong>2077 没出现</strong>；12:03 复跑时它以 ¥89.4（-70%）回到同一接口，说明是分批返回而非下架，已按 12:03 读数补进上表。<a href="https://store.steampowered.com/specials?cc=cn&amp;l=schinese">Steam 中国区特惠页</a> ｜ 核实于 12-19 12:03（官方 <code>featuredcategories</code> 接口，UTC 折算）</p>
 </div>
 
 <details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
@@ -147,7 +260,7 @@ description: "2026-12-19 当日唯一一份，00:05–00:20 取数：13 个来�
   </div>
 </details>
 
-## 观察（10）、币圈那一轮与方法
+## 凌晨观察（10）、币圈那一轮与方法
 
 <details>
 <summary><strong>观察清单：10 条，每条都写了为什么只进观察</strong></summary>
@@ -171,13 +284,13 @@ description: "2026-12-19 当日唯一一份，00:05–00:20 取数：13 个来�
 <details>
 <summary><strong>币圈那一轮：本轮只跑了恐惧贪婪指数，其余源没覆盖</strong></summary>
 <p>这一轮取数只挂了 <code>alternative.me</code> 的指数接口，币安、CoinGecko、CoinMarketCap 这些境外接口在本机仍然连不通（与昨天同一出口问题），所以<strong>本篇没有任何上币、下架、充提开关或服务降级的条目</strong>——不是没有消息，是没取到公告原文，按规则不写。</p>
-<p>情绪只有一个快照：<strong>10（Extreme Fear）</strong>，12-18 读数；此前三天依次是 8、6、5。四天连升但仍在极度恐惧区间，说明「恐慌在缓和、但没人敢做多」，这只是一个快照，不追第二天价格。</p>
+<p>情绪快照：<strong>12（Extreme Fear）</strong>，12-19 读数；此前四天依次是 10、8、6、5。五天连升但仍在极度恐惧区间，说明「恐慌在缓和、但没人敢做多」。12:03 复跑 <code>alternative.me</code> 得到同一读数；这只是一个快照，不追第二天价格。</p>
 <p>边界照旧：不连钱包、不签名、不导私钥、不代充提；不写买卖建议与目标价。</p>
 </details>
 
 <details>
 <summary><strong>四步口径、来源健康度与发布落点</strong></summary>
-<p><strong>① 取数</strong>：12 路并发（<code>urllib</code>，UA 伪装 + 25 秒单源超时），实际覆盖 13 个来源，取回 <strong>183 条</strong>，按标题去重后 <strong>165 条</strong>（Steam 三个板块重复 9 条、HN 与 Lobsters 交叠 3 条、指数无标题计 4 条）。<strong>② 验真</strong>：四个安全条目全部回 NVD API 取原始描述、CVSS 向量与参考链接（详情页是前端渲染，正文以 API 为准）；Immich 回 GitHub <code>v4.0.0</code> 标签与官方升级指南；Steam 与 Epic 价格/窗口全部走官方接口；Apple 与 Windows 11 两条只有小众软件转述，已在正文里标明「未直接打开官方页」。<strong>③ 分级</strong>：🔥 3 / ⭐ 5 / 👀 10。<strong>④ 存档与发布</strong>：Pages 稿 <code>_posts/2026-12-19-info-radar.md</code>，线上 <a href="https://oxygc.github.io/posts/info-radar-2026-12-19/">/posts/info-radar-2026-12-19/</a>。</p>
+<p><strong>① 取数</strong>：两轮各 12 路并发（<code>urllib</code>，UA 伪装 + 25 秒单源超时），均覆盖 13 个来源。首轮（00:05–00:20）取回 <strong>183 条</strong>、去重 <strong>165 条</strong>；午间轮（11:55–12:05）取回 <strong>205 条</strong>、去重 <strong>191 条</strong>（Steam 三板块重复 9 条、指数无标题计 5 条）。<strong>② 验真</strong>：四个安全条目全部回 NVD API 取原始描述、CVSS 向量与参考链接（详情页是前端渲染，正文以 API 为准）；午间新增的 Pinot / PHP / Wasmtime / RSVPMaker 同样回 NVD 取原文与修复版本；Redis 与 HMRC 读了原文时间线；Immich 回 GitHub <code>v4.0.0</code> 标签与官方升级指南；Steam 与 Epic 价格/窗口全部走官方接口；Apple 与 Windows 11 两条只有小众软件转述，已在正文里标明「未直接打开官方页」。<strong>③ 分级</strong>：凌晨 🔥 3 / ⭐ 5 / 👀 10，午间新增 🔥 2 / ⭐ 3 / 👀 4。<strong>④ 存档与发布</strong>：Pages 稿 <code>_posts/2026-12-19-info-radar.md</code>，线上 <a href="https://oxygc.github.io/posts/info-radar-2026-12-19/">/posts/info-radar-2026-12-19/</a>；同日在原文件内更新，不新开文件。</p>
 <table style="width:100%;border-collapse:collapse;font-size:13.5px;">
 <thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
 <th style="padding:6px 8px 6px 0;">来源</th><th style="padding:6px 8px 6px 0;">条数</th><th style="padding:6px 8px 6px 0;">状态</th><th style="padding:6px 8px 6px 0;">备注</th></tr></thead>
@@ -195,7 +308,10 @@ description: "2026-12-19 当日唯一一份，00:05–00:20 取数：13 个来�
 <tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">github-trending</td><td>0</td><td style="color:#c0392b;">ERR</td><td>页面 200，但仓库卡片选择器解析 0 条（改版嫌疑）</td></tr>
 <tr><td style="padding:6px 8px 6px 0;">oss-sec</td><td>0</td><td style="color:#c0392b;">ERR</td><td>只解析到季度索引页，未取到本期条目；RackTables 那条改从 NVD 参考链接取</td></tr>
 </tbody></table>
-<p style="font-size:13px;color:#6b7280;">连续异常说明：<code>v2ex</code> 仍是 TLS 断连，属出口层问题；<code>github-trending</code> 是「页面拿到了、结构对不上」，明天还这样就按新 DOM 重写选择器；<code>oss-sec</code> 的季度索引结构没变，是我的正则只匹配了索引链接，属于脚本问题不是站点问题。另需说明：<strong>Steam specials 只有 10 条</strong>，昨天出现的《赛博朋克 2077 ¥89.4》今天在接口里没有复现，按读数不写。</p>
+<p style="font-size:13px;color:#6b7280;">连续异常说明：<code>v2ex</code> 仍是 TLS 断连，属出口层问题；<code>github-trending</code> 是「页面拿到了、结构对不上」，明天还这样就按新 DOM 重写选择器；<code>oss-sec</code> 的季度索引结构没变，是我的正则只匹配了索引链接，属于脚本问题不是站点问题。另需说明：00:11 那轮 Steam specials 只有 10 条、2077 未出现，12:03 复跑时补上 ¥89.4，已在上文更正。</p>
+<p style="font-size:13px;color:#6b7280;">午间轮（11:55–12:05）复跑读数：<code>ithome</code> 40 / <code>hn</code> 30 / <code>lobsters</code> 25 / <code>nvd</code> 30（≥9.0 共 22 条）/ <code>steam</code> 35（含重复 9 条）/ <code>producthunt</code> 25 / <code>appinn</code> 10 / <code>fng</code> 5 / <code>ruanyifeng</code> 3 / <code>epic</code> 2，合计 205 条、去重 191 条；<code>v2ex</code>、<code>github-trending</code>、<code>oss-sec</code> 仍为 0 条。NVD 这一轮用的是 12-17 12:00 至 12-19 12:00（UTC）的发布窗口。</p>
 <p style="font-size:13px;color:#6b7280;">发布落点：Pages 稿 <code>_posts/2026-12-19-info-radar.md</code>，线上 <a href="https://oxygc.github.io/posts/info-radar-2026-12-19/">/posts/info-radar-2026-12-19/</a>；以 Actions 结论 + 首页 last-modified + sitemap 三件套回读为准。本篇是 2026-12-19 的<strong>当日唯一一份</strong>，同日再复跑只在本文件内更新，不新开文件。</p>
 <p style="font-size:13px;color:#6b7280;"><strong>边界声明</strong>：雷达只收集、验证、报告，绝不代为注册、绑卡、领券、下单；不转载兑换码，不连钱包、不签名、不给买卖建议与目标价。</p>
 </details>
+
+<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行：模型 <code>DeepSeek-V4.1-Flash</code>；Token 用量为会话估算（输入约 21.8 万 / 输出约 2.1 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：成功（Markdown 生成 → <code>_posts/</code> 就地更新 → 推送 GitHub）。发布与 IM 通知回执见同日通知。</p>
