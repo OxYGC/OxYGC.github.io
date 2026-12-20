@@ -204,6 +204,6 @@ description: "2026-12-21 凌晨取数：25 个来源 13 正常 / 12 异常，取
 <p style="font-size:13px;color:#6b7280;"><strong>边界声明</strong>：雷达只收集、验证、报告，绝不代为注册、绑卡、领券、下单；不转载兑换码，不连钱包、不签名、不给买卖建议与目标价。</p>
 </details>
 
-<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行（2026-12-21）：模型 <code>DeepSeek-V4.1-Flash</code>；一轮取数（00:10–00:30）、一次成稿、当日新开文件（昨日无同名稿）。Token 用量为会话估算（输入约 19.5 万 / 输出约 1.5 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：<strong>成功</strong>（Markdown 生成 → <code>_posts/2026-12-21-info-radar.md</code> → 推送 GitHub → Pages 构建）。</p>
+<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行（2026-12-21）：模型 <code>DeepSeek-V4.1-Flash</code>；一轮取数（00:10–00:30）、一次成稿、当日新开文件（昨日无同名稿）。Token 用量为会话估算（输入约 19.5 万 / 输出约 1.5 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：<strong>成功</strong>（Markdown 生成 → <code>_posts/2026-12-21-info-radar.md</code> → 推送 GitHub → Pages 构建；回读线上 URL 200、<code>sitemap.xml</code> 已收录本篇、首页 <code>last-modified</code> 推进到 12-21 00:39）。</p>
 
-<p style="margin:8px 0 0;font-size:12.5px;color:#6b7280;"><strong>通知状态：待发送</strong>。本篇推送后通过飞书与企业微信各发一条状态摘要（含模型、Token 估算、分级计数与线上链接）；发送结果在本段回填。</p>
+<p style="margin:8px 0 0;font-size:12.5px;color:#6b7280;"><strong>通知状态：飞书已送达，企业微信未送达</strong>。飞书（用户身份）00:39:49 发出，<code>message_id om_x100b7db4039a1ca0b172c7c191164b9</code>，内容为本篇状态、分级计数、模型与 Token 估算、线上链接；企业微信机器人返回 <code>850003 authorization expired</code>（「消息」使用权限已过期），需机器人创建者到企业微信「工作台 - 智能机器人」重新授权，本轮<strong>没有可用的企业微信会话</strong>可发。因生成与发布状态均为成功，按「失败才加邮箱」的约定<strong>未触发邮件回退</strong>；企业微信侧授权完成后重跑通知即可，正文不受影响。</p>
