@@ -384,4 +384,6 @@ description: "2026-12-20 午间更新：第二次取数 203 条、去重 199 条
 <p style="font-size:13px;color:#6b7280;"><strong>边界声明</strong>：雷达只收集、验证、报告，绝不代为注册、绑卡、领券、下单；不转载兑换码，不连钱包、不签名、不给买卖建议与目标价。</p>
 </details>
 
-<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行（2026-12-20）：模型 <code>DeepSeek-V4.1-Flash</code>；同日两轮取数（00:03–00:08 / 12:00–12:05）、一次成稿、原文件内更新，未新开文章。Token 用量为会话估算（两轮合计输入约 28.4 万 / 输出约 3.1 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：<strong>成功</strong>（Markdown 生成 → <code>_posts/2026-12-20-info-radar.md</code> 更新 → 推送 GitHub → Pages 构建）。通知状态见本节末尾。</p>
+<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行（2026-12-20）：模型 <code>DeepSeek-V4.1-Flash</code>；同日两轮取数（00:03–00:08 / 12:00–12:05）、一次成稿、原文件内更新，未新开文章。Token 用量为会话估算（两轮合计输入约 28.4 万 / 输出约 3.1 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：<strong>成功</strong>（Markdown 生成 → <code>_posts/2026-12-20-info-radar.md</code> 更新 → 推送 GitHub → Pages 构建）。</p>
+
+<p style="margin:8px 0 0;font-size:12.5px;color:#6b7280;"><strong>通知状态：IM 未送达</strong>。飞书（用户身份）返回 <code>230027 user_unauthorized</code>，缺 <code>im:message.send_as_user</code> 授权，bot 身份被 strict mode 关闭；企业微信机器人「消息」「通讯录」权限均已过期（<code>850003</code>），会话列表查询即被拦截，因此也没有可用的邮箱地址做失败回退。报告本体不受影响，授权完成后重跑通知即可。授权入口：飞书 <code>lark-cli auth login --scope "im:message.send_as_user im:message"</code>；企业微信由机器人创建者前往「工作台 - 智能机器人」授权。</p>
