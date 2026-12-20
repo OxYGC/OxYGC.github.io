@@ -1,14 +1,162 @@
 ---
-title: "资讯雷达 2026-12-20（凌晨版）｜MiCollab 八个漏洞在野利用、LXD 九个 9.9、科乐美 224 万条注册信息、1000xRESIST 限免"
+title: "资讯雷达 2026-12-20（午间更新）｜178 个官网被 Optimizely 投毒、IIS 9.8 已遭大规模利用、澳洲攻击潮、Booking 证件泄露"
 author: OxYGC
-date: 2026-12-20 00:20:00 +0800
+date: 2026-12-20 12:00:00 +0800
 permalink: /posts/info-radar-2026-12-20/
 categories: [Info, Deals, Dev]
-tags: [资讯雷达, 安全漏洞, Mitel, LXD, IBMNetezza, 科乐美, Epic限免, Steam, GeminiHelium, Rattle, 币圈]
-description: "2026-12-20 当日唯一一份：13 个来源 11 正常 / 2 异常，取回 419 条、去重 411 条。Mitel MiCollab 八个漏洞确认在野利用（含未授权 RCE）、LXD 一次修 9 个 9.9、IBM Netezza 9.8；科乐美 Style 最多约 224 万条注册信息可能外泄；Epic《1000xRESIST》限免至 12-21 00:00。"
+tags: [资讯雷达, 安全漏洞, Optimizely, 供应链攻击, IIS, CVE2026142748, Booking, Shelly, RetroGamer, 澳大利亚, Mitel, LXD, Epic限免, 币圈]
+description: "2026-12-20 午间更新：第二次取数 203 条、去重 199 条。国安部披露 Optimizely 供应链投毒波及 BBC、CNN、汇丰、Zoom、宜家等 178 个官网；微软 IIS CVE-2026-142748（9.8）补丁已发但仍被大规模利用，约 80 家美联邦机构成目标；澳大利亚内政部、Woolworths、Aldi 连续中招；Booking.com 第三方身份核验服务商泄露证件资料。凌晨首发的 MiCollab 八个在野利用漏洞与 LXD 九个 9.9 保留在下方。"
 ---
 
-本篇是 2026-12-20 的**当日唯一一份**：凌晨 00:03–00:08 取数，13 个来源里 11 个正常、2 个异常，取回 **419 条**、去重 **411 条**（Steam 三个板块跨榜重复 8 条）。分级为 **🔥 3 / ⭐ 6 / 👀 10**。
+本篇是 2026-12-20 的**当日唯一一份**，按「一天一份、在原文件内更新」的规则在 **12:00** 做了第二次取数：凌晨首发（00:03–00:08）13 个来源 11 正常 / 2 异常，取回 **419 条**、去重 **411 条**；午间补采（12:00–12:05）13 个来源 9 正常 / 1 无新增 / 3 异常，取回 **203 条**、去重 **199 条**。两轮合计分级 **🔥 5 / ⭐ 13 / 👀 19**。
+
+午间这一轮的标题换了主角：凌晨还是「某个产品自己出了漏洞」，到中午变成了「**一整条共享的第三方管道被人接管**」——Optimizely 的一处配置越权，让 BBC、CNN、汇丰、Zoom、宜家等 **178 个官网**同时向访客下发恶意脚本；微软 IIS 的 9.8 补丁发了十二天，仍有约 **80 家美国联邦机构**被同一漏洞打进来。这类攻击里，受害者什么都不用做错。
+
+个人今天只有一个必须做的动作：**在名单里的站点（汇丰、宜家、Zoom、BBC、CNN 等）暂时不要输入银行卡号与登录凭据**；近 24 小时在这些站点付过款的，去翻一遍卡账单。
+
+## 午间更新（12:00 取数）
+
+<div style="border:1px solid #e3e6ea;border-radius:10px;padding:16px 18px;background:#fbfcfd;margin:0 0 28px;">
+<strong style="font-size:15px;">午间行动清单（按紧急度排序）</strong>
+<table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:14px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:6px 8px 6px 0;width:15%;">时点</th><th style="padding:6px 8px 6px 0;">条目</th><th style="padding:6px 8px 6px 0;">动作</th><th style="padding:6px 8px 6px 0;">去哪</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">今天</td>
+<td style="padding:9px 8px 9px 0;"><strong>178 站被投毒（Optimizely）</strong></td>
+<td style="padding:9px 8px 9px 0;">在受影响站点别输卡号 / 密码；查近 24 小时卡账单；浏览器与系统升到最新</td>
+<td style="padding:9px 8px 9px 0;">国安部通报 / IT之家</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">今天</td>
+<td style="padding:9px 8px 9px 0;"><strong>IIS CVE-2026-142748（9.8）</strong></td>
+<td style="padding:9px 8px 9px 0;">确认 IIS 已装 12-08 的 12 月补丁；对公网开 80/443 的 IIS 优先处理，单次请求即可 RCE</td>
+<td style="padding:9px 8px 9px 0;">NVD / 微软</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">今天</td>
+<td style="padding:9px 8px 9px 0;"><strong>Shelly Cloud 用户</strong></td>
+<td style="padding:9px 8px 9px 0;">在官方 App 内改密并开 2FA，重新绑定 Alexa / Google Home / SmartThings；别点邮件里的改密链接</td>
+<td style="padding:9px 8px 9px 0;">Shelly 安全通报</td></tr>
+<tr style="border-bottom:1px solid #eef0f2;">
+<td style="padding:9px 8px 9px 0;">今天</td>
+<td style="padding:9px 8px 9px 0;"><strong>Booking.com / Retro Gamer 用户</strong></td>
+<td style="padding:9px 8px 9px 0;">防「订单异常 / 退款 / 工单回复」钓鱼；支付平台开 2FA；同密码的其它站点一并改</td>
+<td style="padding:9px 8px 9px 0;">Booking 通知 / Retro Gamer 通报</td></tr>
+<tr>
+<td style="padding:9px 8px 9px 0;color:#c0392b;font-weight:700;">12-21 00:00</td>
+<td style="padding:9px 8px 9px 0;"><strong>Epic《1000xRESIST》</strong></td>
+<td style="padding:9px 8px 9px 0;">仍可 0 元领取，接口给的结束时间是 12-21 00:00（北京时间）；同一时刻起换成 Mystery Game 5</td>
+<td style="padding:9px 8px 9px 0;">Epic 接口 / 商店页</td></tr>
+</tbody></table>
+<p style="font-size:12.5px;color:#6b7280;margin:12px 0 2px;">表内时点均为北京时间。Steam 这一轮**没有更新**：<code>store.steampowered.com</code> 的 https 与 http 两个入口都失败（TLS EOF / 502 forwarding error），价格沿用凌晨读数，见下方凌晨段。</p>
+</div>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;" open>
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">178 个官网同时「中毒」：Optimizely 配置被越权，恶意脚本走官方 CDN 下发 ｜ <span style="color:#c0392b;">服务器没被攻破</span> ｜ <span style="color:#6b7280;">当天载荷改写 26 次</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p>国家安全部 12-20 披露：攻击者利用网站优化平台 <strong>Optimizely</strong> 的漏洞，向 <strong>BBC、CNN、汇丰银行、Zoom、宜家等 178 个机构的官网</strong>注入恶意代码（IT之家 12-20 10:33 转述）。覆盖金融、科技、零售、传媒、航空、医疗等行业，访客遍布全球。</p>
+    <p>这次最值得记住的是攻击路径：<strong>受害网站的服务器和业务代码都没被攻破</strong>。攻击者利用平台注册机制的漏洞拿到项目修改权限，把恶意脚本写进项目自定义代码字段；这些站点默认加载该平台的前端脚本，载荷经<strong>平台官方 CDN</strong> 分发，域名与证书都是可信状态——所以浏览器地址栏没有任何异常。用通报里的话说，是「一处突破、多站波及」。</p>
+    <p>处置侧的信息同样重要：公开监测显示事发当日恶意载荷被<strong>改写 26 次</strong>，先后篡改加密货币收款地址、窃取表单中的银行卡信息、新增针对移动端的攻击逻辑，并预置多条备用加载链路对抗封堵。链上记录显示攻击者钱包<strong>已收到多笔加密货币</strong>；有多少银行卡号与登录凭据流向攻击者服务器，目前仍不清楚。</p>
+    <p><strong>今天怎么处置</strong>：① 名单内站点今天不要输入卡号、CVV 或登录凭据，能用官方 App 就别在网页表单里填；② 近 24 小时在这些站点付过款的，逐笔核对卡账单，发现小额试探性扣款立刻挂失换卡；③ 浏览器、系统与常用软件升到最新（另有一篇相关报道的标题提到旧版 iOS 访问即中招，本轮<strong>没有读到正文</strong>，不采信细节，但「先升级」这个动作不受影响）。</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://www.ithome.com/1/044/682.htm">IT之家报道</a> ｜ 核实于 12-20 12:04（IT之家正文读取通报全文的攻击路径、改写次数与链上收款描述；<strong>未直接打开国安部原文</strong>，也<strong>未拿到 178 站完整名单</strong>，名单与逐站影响未核实）</p>
+  </div>
+</details>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">IIS 9.8 补丁发了十二天，约 80 家美国联邦机构仍在被打 ｜ <span style="color:#c0392b;">CVE-2026-142748</span> ｜ <span style="color:#6b7280;">单次 Web 请求即可 RCE</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p>NVD 里 <strong>CVE-2026-142748</strong> 的读数是 CVSS 3.1 <strong>9.8 CRITICAL</strong>，向量 <code>AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H</code>，12-08 发布、状态 Analyzed。路透社与福克斯新闻的报道把后果写清楚了：攻击者<strong>只发一次 Web 请求</strong>就能在目标服务器上远程执行代码；微软 12-08 已发补丁，但在管理员完成更新前，攻击者已用自动化工具对全球数千台服务器发起攻击。</p>
+    <p>已经确认的受害面：美国司法部一套正在淘汰的旧版紧急警报系统被入侵，系统已关闭，攻击者可能访问了含政府雇员电话号码与短信内容的数据库（司法部尚未证实个人数据泄露）；国务院一份内部备忘录显示，该部门在调查「可能与同一微软漏洞有关」的安全事件期间<strong>关闭了多个系统</strong>，发言人只确认「已装补丁并加强防护」，未确认入侵。路透社称近期约 <strong>80 个美国联邦机构</strong>成为目标，含 NASA、能源部与专利商标局。</p>
+    <p>发现过程也值得记一笔：安全机构 Gambit Security 最先发现入侵，原因是攻击者使用一款名为 ARTEX 的 AI 测试工具时<strong>把日志暴露在公网</strong>——攻防两侧都在用 AI 工具，这一侧的错误把行动暴露了。</p>
+    <p><strong>今天怎么处置</strong>：把你手上所有 IIS 列出来，确认装的是微软 12-08 那批 12 月补丁（不是「上个月刚打过」）；对公网提供 80/443 的实例优先，装完重启 w3wp 再验一次版本；同机上的 Windows 补丁与 IIS 模块版本一起查，别只补一半。没有 IIS 的忽略此条。</p>
+    <p style="font-size:12.5px;color:#6b7280;">NVD CVE-2026-142748（9.8 / Analyzed）｜ <a href="https://www.ithome.com/1/044/648.htm">IT之家转述路透社与福克斯</a> ｜ 核实于 12-20 12:03（NVD API 读取评分、向量与发布时间；IT之家正文读取机构数量与处置描述；<strong>未读微软官方公告原文</strong>，未拿到 KB 号）</p>
+  </div>
+</details>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">澳大利亚「空前攻击潮」：内政部关停部分在线服务，Woolworths 线上业务瘫痪数周 ｜ <span style="color:#c0392b;">原因未明</span> ｜ <span style="color:#6b7280;">别急着归因到 IIS</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p>彭博社报道，澳大利亚内政部 12-20 在官网发声明，确认遭到网络攻击，影响「少量非核心在线服务」，调查期间已<strong>暂时关闭部分在线表单和门户</strong>，但没说是哪些服务。这轮攻击潮里它是最受关注的政府机构。</p>
+    <p>本月以来澳大利亚连续中招：零售巨头 <strong>Woolworths Group</strong> 的线上业务已瘫痪数周，公司预计在线购物服务要到 <strong>2027 年</strong>才能恢复；连锁超市 <strong>Aldi</strong> 在周六确认一起「安全事件」影响了当地部分应用与系统。</p>
+    <p><strong>怎么读这条</strong>：目前<strong>没有任何一方把澳洲这一轮与 IIS 漏洞或 Optimizely 事件挂钩</strong>，时间上重合不等于同源。对读者的实际意义只有一条：如果你在这些平台有账户或订阅，近期收到「订单异常 / 退款 / 补偿」的邮件短信，按钓鱼处理——大规模事件后钓鱼邮件通常会跟进一到两周。</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://www.ithome.com/1/044/662.htm">IT之家转述彭博社</a> ｜ 核实于 12-20 12:02（正文读取内政部声明要点与 Woolworths / Aldi 的时间线；未读内政部声明原文，未获攻击手法与归因）</p>
+  </div>
+</details>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">一上午三起泄露，都出在「外包与后台」：Booking 证件、Shelly 账号库、Retro Gamer 工单 ｜ <span style="color:#c0392b;">自身系统没事不等于数据没事</span> ｜ <span style="color:#6b7280;">密码哈希也在风险里</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p><strong>Booking.com（第三方身份核验服务商）</strong>：平台发安全警告，称一家负责核验用户身份的<strong>外部服务商</strong>发生泄露，未授权人员可能获取了用户<strong>身份证件资料、身份核验过程中提交的图片，以及相关审核结果</strong>。Booking 强调自身系统未被影响；但没说涉及哪类证件、泄露了证件中的哪些字段、涉事服务商是谁、影响多少人，也没说受影响的是旅客还是住宿方。前一天住宿平台 <strong>Hostelworld</strong> 也披露泄露，已有用户报告收到用真实预订信息做诱饵的 <strong>WhatsApp 钓鱼</strong>。</p>
+    <p><strong>Shelly（智能家居云）</strong>：12-17 攻击者侵入部分 IT 基础设施，公司当天阻断访问，但在此之前攻击者<strong>已经拿到了 Shelly Cloud 账户数据库备份</strong>的访问权限。可能涉及邮箱地址与设备 IP；官方特别提醒<strong>较短或重复使用的密码可能被从库中还原</strong>。影响面包括 Shelly Cloud、Shelly Smart Control App 与平台云服务，新固件推送已暂停（官方称未发现固件被篡改，也未发现固件或云服务本身存在漏洞）。已处置：移除攻击者账户与工具、禁用泄露凭据、更换受影响安全密钥。要求用户改密，并<strong>重新绑定 Alexa / Google Home / SmartThings</strong>。</p>
+    <p><strong>Retro Gamer（德国游戏媒体）</strong>：12-18 22:50，攻击者<strong>通过网站客服工单系统</strong>入侵服务器，拿到一个管理员账户权限，改密并植入后门；运营方推测可能借助了 AI 工具。12-19 13:45 发现，14:40 控制，重建管理员账户、关闭工单系统、删除后门文件。由于后门外传数据用 <strong>AES 加密</strong>，运营方无法确认到底被拿走什么，只知道<strong>部分用户支付信息可能泄露</strong>，密码哈希也可能在列（加盐也存在被批量爆破的风险）。</p>
+    <p><strong>今天怎么处置</strong>：这三起的共同点是「你自己的系统没被打，但你的数据在别人那里」。① Shelly 用户在<strong>官方 App 内</strong>改密并开 2FA，别从邮件链接进去改；② Booking 用户不必恐慌式改密，但要按「证件 + 核验图片可能外泄」的假设防身份冒用，警惕要求补充证件照片的来电；③ 有 Retro Gamer 账户的把密码改掉，并在支付平台开 2FA；④ 三起都适用同一条：同一个密码在别处用过，就改那一处。</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://www.ithome.com/1/044/655.htm">Booking / IT之家</a> ｜ <a href="https://www.ithome.com/1/044/642.htm">Shelly / IT之家</a> ｜ <a href="https://www.ithome.com/1/044/653.htm">Retro Gamer / IT之家</a> ｜ 核实于 12-20 12:03（三篇正文分别读取字段、时间线与处置建议；<strong>未读三家官方通报原文</strong>，人数与完整影响面均未公布）</p>
+  </div>
+</details>
+
+<details style="border:1px solid #e8ebef;border-radius:8px;margin:0 0 10px;">
+  <summary style="cursor:pointer;padding:12px 16px;font-size:15.5px;font-weight:600;color:#1f2329;">开发侧三条：会带 AI 智能体的高级开发薪资溢价 57%、Perplexity 上 Mac 编程智能体、Linux 7.5 删掉失效五年的检测 ｜ <span style="color:#c0392b;">都不需要今天动手</span> ｜ <span style="color:#6b7280;">但值得看一眼</span></summary>
+  <div style="padding:2px 16px 14px;border-top:1px dashed #eef0f2;">
+    <p><strong>薪资分化</strong>：英国《金融时报》援引 Indeed 数据——英国招聘信息中提及 AI 智能体技术的高级软件工程师岗位，年薪中位数 <strong>11 万英镑</strong>，比不提该技术的同类岗位<strong>高 57%</strong>；其他软件开发岗位英国溢价约 30%、美国最高 29%。提及 AI 智能体的岗位占比从今年 1 月的 5% 升到 11 月的<strong>逾 12.5%</strong>；但职位空缺总量仍远低于 2022 年峰值。Harrison Clarke 的统计称，美国为大型科技公司做 AI 智能体的高级开发，年薪中位数可达 <strong>55.5 万美元</strong>，略高于机器学习工程师。</p>
+    <p><strong>Perplexity for Engineering（Mac）</strong>：本周上线，可从 <strong>Codex 与 Claude Code 一键导入</strong>项目配置、技能与连接器；不迁移聊天记录，导入的连接器要重新登录，之后在 Codex 里的修改也不会同步。同时加了内置浏览器、iPhone 远程看任务进度。值得注意的是 <strong>26.50.0 起</strong>新增「允许访问的文件夹」限制，<strong>默认关闭</strong>，要手动开——让智能体在自己机器上跑，这个开关比多一个功能更重要。</p>
+    <p><strong>Linux 7.5 移除 BIOS 内存检测</strong>：Phoronix 报道，红帽工程师的补丁把 x86 上「检测 BIOS 是否改写物理内存前 64 KiB」的功能删掉，涉及 9 个文件、<strong>删 266 行</strong>，11-12 已合入 tip 的 x86/cleanups 分支。理由是这项检测在 <strong>Linux 5.13（2021 年年中）就已失效</strong>，五年来没人报告——内核改了预留内存的顺序，检测程序找不到可扫描区域，等于被弃用。纯清理，无安全影响。</p>
+    <p style="font-size:12.5px;color:#6b7280;"><a href="https://www.ithome.com/1/044/675.htm">薪资 / IT之家</a> ｜ <a href="https://www.ithome.com/1/044/664.htm">Perplexity / IT之家</a> ｜ <a href="https://www.ithome.com/1/044/685.htm">Linux / IT之家转述 Phoronix</a> ｜ 核实于 12-20 12:04（三篇正文读取数字与版本号；薪资为招聘平台统计口径，未独立复核样本）</p>
+  </div>
+</details>
+
+## 午间观察（9）
+
+<details>
+<summary><strong>观察清单：9 条，每条都写了为什么只进观察</strong></summary>
+<table style="width:100%;border-collapse:collapse;font-size:13.5px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:6px 8px 6px 0;width:34%;">条目</th><th style="padding:6px 8px 6px 0;">为什么只进观察</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>1Password 停止在 Linux 设备上使用</strong><br><span style="color:#8a9099;font-size:12px;">HN 301 分，The Register 12-18</span></td><td style="padding:8px 8px 8px 0;">标题点多清楚：假面试导致入侵后，1Password 弃用企业 Linux 设备。但 The Register 正文在本机被反爬拦住（只返回 “Are we human?”），<strong>没读到入侵路径、影响范围与官方声明</strong>，不写细节。公司设备管理策略值得参考，个人无需动作。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>Signal Desktop 删除聊天后仍保留联系人信息</strong><br><span style="color:#8a9099;font-size:12px;">HN 57 分，resident.ngo 实验室文章</span></td><td style="padding:8px 8px 8px 0;">属于隐私设计取舍而非漏洞，作者给的是数据库层面的观测方法；本轮没做本地复现，也没看到 Signal 官方回应。对普通用户没有当日动作，只提醒「删聊天不等于删元数据」。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>Zoom 自定义视频编解码的 0-day RCE</strong><br><span style="color:#8a9099;font-size:12px;">HN 24 分，mrbruh.com 技术长文</span></td><td style="padding:8px 8px 8px 0;">只有研究者的单篇利用分析，没有 Zoom 公告、CVE 编号与修复版本；热度也低。按「没有厂商确认不进重点」处理，等公告。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>OpenAI 称又攻克一道「千禧年大奖难题」</strong><br><span style="color:#8a9099;font-size:12px;">IT之家 12-20 10:25</span></td><td style="padding:8px 8px 8px 0;">继「黎曼猜想」之后的第二回。只有官方说法与转述，<strong>没有论文、没有同行评审、没有可复现的证明文本</strong>；数学界尚未表态。按「厂商自述不当成果」处理。HN 上 108 分的 BSD 秩猜想论文是另一回事，两件别混。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>Grok Bot 额度限制：要么收支平衡，要么用用户数据训练</strong><br><span style="color:#8a9099;font-size:12px;">IT之家 12-20 09:35</span></td><td style="padding:8px 8px 8px 0;">马斯克的公开表态，属于商业策略信号；没有给出具体额度、时间表与数据条款变更。真正要看的是隐私政策怎么改，现在还没改。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>微软 365 订阅「涨价又缩水」、Office 2016 停在线视频</strong><br><span style="color:#8a9099;font-size:12px;">IT之家 12-20 09:30 / 11:15</span></td><td style="padding:8px 8px 8px 0;">外媒吐槽的是定价策略，不是漏洞；Office 2016 停的是「在线视频插入」一项功能，买断版用户按既有文档操作即可。对今天没有动作，续订前比一下价即可。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>AI 编程 Agent 的「许可证之战」</strong><br><span style="color:#8a9099;font-size:12px;">HN 1754 分（MIT + NO CLAUDE）、1196 分（Opus 5.5 拒绝生物学相关代码）</span></td><td style="padding:8px 8px 8px 0;">前者是社区自发的新许可证草案，后者是个人在 Tell HN 里的描述；两边都<strong>没有厂商确认与条款原文</strong>。信号是真的——AI 使用边界正在变成许可证条款——但今天没有可执行动作。</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:8px 8px 8px 0;"><strong>GitHub Trending 被「Skills 仓库」占了三席</strong><br><span style="color:#8a9099;font-size:12px;">12-20 12:05 抓取</span></td><td style="padding:8px 8px 8px 0;"><code>mattpocock/skills</code>（1,170 stars today）、<code>sickn33/agentic-awesome-skills</code>（宣称 3,823+ 技能）、<code>google-gemini/gemini-skills</code> 同时在榜。趋势成立，但这些仓库质量差异极大，<strong>不建议直接装进生产环境的 agent</strong>；今天只记录信号。</td></tr>
+<tr><td style="padding:8px 8px 8px 0;"><strong>阮一峰周刊第 424 期：Awesome 仓库不再 awesome</strong><br><span style="color:#8a9099;font-size:12px;">12-20 09:20 发布</span></td><td style="padding:8px 8px 8px 0;">本期主线是「清单仓库被 AI 灌水」——和上面 Trending 的 Skills 仓库是同一件事的两面。属于阅读材料，不是当日动作。</td></tr>
+</tbody></table>
+</details>
+
+<details>
+<summary><strong>午间币圈：指数再升到 13，仍在极度恐惧；交易所源第三轮未通</strong></summary>
+<p><code>alternative.me</code> 12-20 08:00（北京时间）读数 <strong>13（Extreme Fear）</strong>，前五天依次是 <strong>12、10、8、6、5</strong>——连续第六天回升，但仍在极度恐惧区间。回升速度在放缓，和「恐慌在退、但没人敢加仓」的读数一致。</p>
+<p><code>api.binance.com</code> 与 <code>api.coingecko.com</code> 这一轮仍返回 <code>000</code>，<strong>本篇依旧没有任何上币、下架、充提开关或服务降级条目</strong>——不是没消息，是没取到公告原文，按规则不写。边界照旧：不连钱包、不签名、不导私钥、不代充提；不给买卖建议与目标价。</p>
+</details>
+
+<details>
+<summary><strong>午间取数：来源健康度、与凌晨的差异</strong></summary>
+<table style="width:100%;border-collapse:collapse;font-size:13.5px;">
+<thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
+<th style="padding:6px 8px 6px 0;">来源</th><th style="padding:6px 8px 6px 0;">条数</th><th style="padding:6px 8px 6px 0;">状态</th><th style="padding:6px 8px 6px 0;">备注</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">ithome</td><td>60</td><td>正常</td><td>RSS，12-19 15:40–12-20 11:50（北京时间）；本轮主要信源</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">hackernews</td><td>31</td><td>正常</td><td>Algolia front_page；头部三条均为 AI 争议帖</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">lobsters</td><td>25</td><td>正常</td><td>hottest.json；与 HN 重复 4 条</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">nvd</td><td>0</td><td>正常</td><td>12-19 16:00–12-20 04:05 UTC <strong>零新增</strong>；12-08 的 CVE-2026-142748 按单条查询核对</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">producthunt</td><td>50</td><td>正常</td><td>Atom feed；仅 Perplexity for Engineering 与 Wring 2.0 值得看，其余未入选</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">appinn</td><td>10</td><td>正常</td><td>RSS；本轮无新增安全条目</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">fng</td><td>8</td><td>正常</td><td>指数 13，前值 12 / 10 / 8 / 6 / 5</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">ruanyifeng</td><td>3</td><td>正常</td><td>周刊第 424 期 12-20 09:20 发布</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">epic</td><td>2</td><td>正常</td><td>《1000xRESIST》结束 12-20 16:00 UTC；Mystery Game 5 紧随其后</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">github-trending</td><td>14</td><td>正常</td><td>今日头部 <code>google/GNM</code> 351、<code>Leonxlnx/cinetic</code> 1,319、<code>mattpocock/skills</code> 1,170</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">steam</td><td>0</td><td style="color:#c0392b;">ERR</td><td>https <code>SSL: UNEXPECTED_EOF_WHILE_READING</code>；http 返回 <code>502 forwarding error</code>，价格沿用凌晨读数</td></tr>
+<tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">v2ex</td><td>0</td><td style="color:#c0392b;">ERR</td><td>同一出口 TLS 断连，连续第二轮</td></tr>
+<tr><td style="padding:6px 8px 6px 0;">oss-sec</td><td>0</td><td style="color:#c0392b;">ERR</td><td>季度索引页结构未变，仍取不到本期条目；安全条目改走 NVD 单条查询</td></tr>
+</tbody></table>
+<p style="font-size:13px;color:#6b7280;">本轮取回 <strong>203 条</strong>、去重 <strong>199 条</strong>（HN 与 Lobsters 重复 4 条）。与凌晨相比多出的失败是 Steam（凌晨 00:06 正常、12:00 两个入口都断），v2ex 与 oss-sec 为连续失败。NVD 本轮窗口内<strong>零新增</strong>不是故障——API 返回 <code>totalResults: 0</code>，属正常空窗。</p>
+<p style="font-size:13px;color:#6b7280;">口径说明：执行环境仍未挂载 <code>info-task-gc</code> 技能文件（与凌晨、与 12-19 的情况一致），因此沿用仓库既有稿件的 13 源清单与四步流程（取数 → 回原文验真 → 分级 → 存档发布）。午间只补采增量，不改写凌晨已核实的内容；两轮的分级与失败源分开记录，便于回溯。</p>
+<p style="font-size:13px;color:#6b7280;"><strong>边界声明</strong>：雷达只收集、验证、报告，绝不代为注册、绑卡、领券、下单；不转载兑换码，不连钱包、不签名、不给买卖建议与目标价。涉及个人财产的条目只给处置动作，不推荐任何第三方「修复工具」。</p>
+</details>
+
+## 凌晨首发：值得看（9）
+
 
 今晚的主线是「已经打起来」而不是「可能被打」：Mitel 在 12-17 的公告里直接确认 **8 个 CVE 正在被利用**，其中 CVE-2026-146888 不需要账号，只要知道一个正在进行的会议号；LXD 一次修掉 **9 个 9.9**，全部指向「受限项目里的普通用户拿到宿主机 root」；IBM Netezza 则是一个 9.8 的格式化字符串。
 
@@ -182,7 +330,7 @@ description: "2026-12-20 当日唯一一份：13 个来源 11 正常 / 2 异常�
   </div>
 </details>
 
-## 凌晨观察（10）与币圈那一轮
+## 凌晨首发：观察（10）与币圈那一轮
 
 <details>
 <summary><strong>观察清单：10 条，每条都写了为什么只进观察</strong></summary>
@@ -236,4 +384,4 @@ description: "2026-12-20 当日唯一一份：13 个来源 11 正常 / 2 异常�
 <p style="font-size:13px;color:#6b7280;"><strong>边界声明</strong>：雷达只收集、验证、报告，绝不代为注册、绑卡、领券、下单；不转载兑换码，不连钱包、不签名、不给买卖建议与目标价。</p>
 </details>
 
-<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行：模型 <code>DeepSeek-V4.1-Flash</code>；Token 用量为会话估算（输入约 19.6 万 / 输出约 2.3 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：成功（Markdown 生成 → <code>_posts/</code> 新建 → 推送 GitHub）。IM 通知本轮未送达：飞书用户身份缺 <code>im:message.send_as_user</code> 授权，企业微信机器人消息权限已过期；授权入口见同日交付说明。</p>
+<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行（2026-12-20）：模型 <code>DeepSeek-V4.1-Flash</code>；同日两轮取数（00:03–00:08 / 12:00–12:05）、一次成稿、原文件内更新，未新开文章。Token 用量为会话估算（两轮合计输入约 28.4 万 / 输出约 3.1 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：<strong>成功</strong>（Markdown 生成 → <code>_posts/2026-12-20-info-radar.md</code> 更新 → 推送 GitHub → Pages 构建）。通知状态见本节末尾。</p>
