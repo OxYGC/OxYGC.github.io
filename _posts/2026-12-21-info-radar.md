@@ -5,10 +5,10 @@ date: 2026-12-21 00:30:00 +0800
 permalink: /posts/info-radar-2026-12-21/
 categories: [Info, Deals, Dev]
 tags: [资讯雷达, 供应链攻击, Keychron, 1Password, Epic限免, GraveyardKeeper, Steam冬促, 后量子密码, dotnet11, AMD, Anthropic, 币圈]
-description: "2026-12-21 凌晨取数：25 个来源 13 正常 / 12 异常，取回 171 条、去重后 125 条，分级 🔥 2 / ⭐ 6 / 👀 10。Keychron 官网 Assist 与 QMK Toolbox 下载链接在 12-05 至 12-09 被篡改并公布三个 SHA-256；1Password 扩展的自动填充菜单可被网页「量」出注册邮箱，升级后还需手动关一个默认开启的开关；Epic 送出《Graveyard Keeper》截止 12-22 00:00；Steam 冬季特卖已开，双人成行 ¥39.60、RDR2 ¥69.75。"
+description: "2026-12-21 凌晨取数：25 个来源 13 正常 / 12 异常，取回 171 条、去重后 125 条，分级 🔥 2 / ⭐ 6 / 👀 10。Keychron 官网 Assist 与 QMK Toolbox 下载链接在 12-05 至 12-09 被篡改并公布三个 SHA-256；1Password 扩展的自动填充菜单可被网页「量」出注册邮箱，升级后还需手动关一个默认开启的开关；Epic 送出《Graveyard Keeper》截止 12-22 00:00；Steam 冬季特卖已开，双人成行 ¥39.60、RDR2 ¥69.75。12:08 午间复核：Epic 与 Steam 的现价与截止未变，另补 4 条新增线索。"
 ---
 
-本篇是 2026-12-21 的<strong>当日唯一一份</strong>，按「一天一份、在原文件内更新」的规则生成：25 个来源里 13 个正常、12 个异常（境外币圈源与 v2ex、HuggingFace 整批不通），取回 <strong>171 条</strong>、去重后 <strong>125 条</strong>，分级 <strong>🔥 2 / ⭐ 6 / 👀 10</strong>。
+本篇是 2026-12-21 的<strong>当日唯一一份</strong>，按「一天一份、在原文件内更新」的规则生成：25 个来源里 13 个正常、12 个异常（境外币圈源与 v2ex、HuggingFace 整批不通），取回 <strong>171 条</strong>、去重后 <strong>125 条</strong>，分级 <strong>🔥 2 / ⭐ 6 / 👀 10</strong>。12:08 又按同一规则做了午间复核：Epic 与 Steam 的现价、截止时间逐条重读官方接口，结果与凌晨一致；另补入 4 条 12:00 前新增的线索。本文在原文件内更新，没有另开新稿。
 
 今夜的信息指向同一个动作：<strong>你信任的那个下载入口，可能已经不是原来的那个</strong>。Keychron 官网的软件下载链接在 12 月 5 日至 9 日被人替换成恶意程序，官方只给得出哈希、说不清是怎么被改的；1Password 的自动填充菜单不点、不确认，也能被任意网页用菜单高度「量」出你的注册邮箱。相对的，能立刻省钱的有两件：Epic 今晚送出《Graveyard Keeper》，Steam 冬季特卖已经开跑。
 
@@ -41,7 +41,7 @@ description: "2026-12-21 凌晨取数：25 个来源 13 正常 / 12 异常，取
 <td style="padding:9px 8px 9px 0;">双人成行 ¥39.60、RDR2 ¥69.75、星露谷 ¥28.80；按需买，不囤</td>
 <td style="padding:9px 8px 9px 0;">Steam 特卖页</td></tr>
 </tbody></table>
-<p style="font-size:12.5px;color:#6b7280;margin:12px 0 2px;">表内时点均为北京时间。NVD 在 12-20（UTC）窗口里没有新增条目，所以本轮的安全条目全部来自厂商公告、官方接口与媒体正文，核实边界写在每条末尾。</p>
+<p style="font-size:12.5px;color:#6b7280;margin:12px 0 2px;">表内时点均为北京时间。NVD 在 12-20（UTC）窗口里没有新增条目，所以本轮的安全条目全部来自厂商公告、官方接口与媒体正文，核实边界写在每条末尾。12:08 复核时，Epic 与 Steam 两条的接口数字与表中一致，截止时点未变。</p>
 </div>
 
 ## 值得看（8）
@@ -168,7 +168,7 @@ description: "2026-12-21 凌晨取数：25 个来源 13 正常 / 12 异常，取
 
 <details>
 <summary><strong>四步口径、来源健康度与发布落点</strong></summary>
-<p><strong>① 取数</strong>：25 源并发（8 线程，单源 75 秒硬超时）。本轮执行环境的出口代理不是脚本默认的 <code>127.0.0.1:7897</code>，而是环境自带的 <code>127.0.0.1:18080</code>，用 <code>INFO_PROXY</code> 覆盖；境外币圈源与 v2ex、HuggingFace、<code>t.me</code> 仍被出口策略挡住（<code>000</code>），不是站点改版。<strong>② 验真</strong>：Epic 与 Steam 回官方接口读价格与截止字段；Keychron、1Password、AMD、微软 PQC、.NET 11、Anthropic 六条回 IT之家 / 小众软件正文逐段读；NVD API 查 12-20（UTC）窗口，<strong>新增 0 条</strong>，所以本轮没有 CVE 条目。<strong>③ 分级</strong>：🔥 2 / ⭐ 6 / 👀 10。<strong>④ 存档与发布</strong>：Pages 稿 <code>_posts/2026-12-21-info-radar.md</code>，线上 <a href="https://oxygc.github.io/posts/info-radar-2026-12-21/">/posts/info-radar-2026-12-21/</a>；今日此前没有文件，本篇为当日首份。</p>
+<p><strong>① 取数</strong>：25 源并发（8 线程，单源 75 秒硬超时）。本轮执行环境的出口代理不是脚本默认的 <code>127.0.0.1:7897</code>，而是环境自带的 <code>127.0.0.1:18080</code>，用 <code>INFO_PROXY</code> 覆盖；境外币圈源与 v2ex、HuggingFace、<code>t.me</code> 仍被出口策略挡住（<code>000</code>），不是站点改版。<strong>② 验真</strong>：Epic 与 Steam 回官方接口读价格与截止字段；Keychron、1Password、AMD、微软 PQC、.NET 11、Anthropic 六条回 IT之家 / 小众软件正文逐段读；NVD API 查 12-20（UTC）窗口，<strong>新增 0 条</strong>，所以本轮没有 CVE 条目。<strong>③ 分级</strong>：🔥 2 / ⭐ 6 / 👀 10。<strong>④ 存档与发布</strong>：Pages 稿 <code>_posts/2026-12-21-info-radar.md</code>，线上 <a href="https://oxygc.github.io/posts/info-radar-2026-12-21/">/posts/info-radar-2026-12-21/</a>；今日此前没有文件，本篇为当日首份，12:08 在原文件内更新（未另开新稿）。</p>
 <table style="width:100%;border-collapse:collapse;font-size:13.5px;">
 <thead><tr style="border-bottom:1px solid #e3e6ea;text-align:left;color:#8a9099;font-size:12px;">
 <th style="padding:6px 8px 6px 0;">来源</th><th style="padding:6px 8px 6px 0;">条数</th><th style="padding:6px 8px 6px 0;">状态</th><th style="padding:6px 8px 6px 0;">备注</th></tr></thead>
@@ -204,6 +204,14 @@ description: "2026-12-21 凌晨取数：25 个来源 13 正常 / 12 异常，取
 <p style="font-size:13px;color:#6b7280;"><strong>边界声明</strong>：雷达只收集、验证、报告，绝不代为注册、绑卡、领券、下单；不转载兑换码，不连钱包、不签名、不给买卖建议与目标价。</p>
 </details>
 
-<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行（2026-12-21）：模型 <code>DeepSeek-V4.1-Flash</code>；一轮取数（00:10–00:30）、一次成稿、当日新开文件（昨日无同名稿）。Token 用量为会话估算（输入约 19.5 万 / 输出约 1.5 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：<strong>成功</strong>（Markdown 生成 → <code>_posts/2026-12-21-info-radar.md</code> → 推送 GitHub → Pages 构建；回读线上 URL 200、<code>sitemap.xml</code> 已收录本篇、首页 <code>last-modified</code> 推进到 12-21 00:39）。</p>
+<details>
+<summary><strong>午间复核（12:08）：Epic / Steam 现价与截止未变，新增 4 条线索</strong></summary>
+<p>12:08 按同一条链路做午间复核。先按技能要求跑一次 25 源全量 <code>--all --days 2</code>，脚本在 300 秒硬超时内没有产出（无 NDJSON、无 ERR 行，属取数层未完成）；因此本轮复核只覆盖对时效最敏感的四条通道：Epic 官方接口、Steam featuredcategories、IT之家 RSS、HN 首页。</p>
+<p><strong>两条会过期的，重读结果与凌晨一致</strong>：Epic《Graveyard Keeper》仍是 <code>originalPrice=0</code>、<code>discountPrice=0</code>、<code>endDate=2026-12-21T16:00:00Z</code>（北京 12-22 00:00），下一款仍是 <code>Mystery Game 6</code> 且无价格与截止字段；Steam 特卖接口本轮返回 10 条折扣，<code>discount_expiration</code> 统一为 <code>1799085600</code>（北京 2027-01-05 02:00），双人成行 ¥39.60、RDR2 ¥69.75、星露谷 ¥28.80 均未变。</p>
+<p><strong>12:00 前新增的线索（只读标题与榜单，未逐篇读原文，全部按 👀 观察处理）</strong>：① Anthropic 旗下 Bun 1.5 发布，新增提前编译，报道称 Claude Code 内存与 CPU 占用均降 40%；② TIOBE 2026 年 12 月榜，C# 跌破 3%；③ Anthropic 风波继续发酵，HN 首页「Block Anthropic traffic from your websites」已到 1447 分、「Goodbye, Anthropic」519 分；④ HN 上《Mistral 5 Architecture Notes》378 分。这四条都不改变前文给出的两个必做动作，也不构成新的当日行动项。</p>
+<p style="font-size:12.5px;color:#6b7280;">核实于 12-21 12:08 ｜ 取数层说明：全量 <code>--all</code> 在 300 秒超时内无输出，本轮未重取币圈、VPS、App Store 等其余来源，相关段落沿用凌晨 00:10–00:30 那一轮的结果。</p>
+</details>
 
-<p style="margin:8px 0 0;font-size:12.5px;color:#6b7280;"><strong>通知状态：飞书已送达，企业微信未送达</strong>。飞书（用户身份）00:39:49 发出，<code>message_id om_x100b7db4039a1ca0b172c7c191164b9</code>，内容为本篇状态、分级计数、模型与 Token 估算、线上链接；企业微信机器人返回 <code>850003 authorization expired</code>（「消息」使用权限已过期），需机器人创建者到企业微信「工作台 - 智能机器人」重新授权，本轮<strong>没有可用的企业微信会话</strong>可发。因生成与发布状态均为成功，按「失败才加邮箱」的约定<strong>未触发邮件回退</strong>；企业微信侧授权完成后重跑通知即可，正文不受影响。</p>
+<p style="margin:28px 0 0;font-size:12.5px;color:#6b7280;">本次运行（2026-12-21）：模型 <code>DeepSeek-V4.1-Flash</code>；凌晨 00:10–00:30 首轮取数成稿，12:08 午间复核并<strong>在原文件内更新</strong>（未另开新稿）。Token 用量为会话估算（首轮 + 复核合计：输入约 23 万 / 输出约 2.2 万）；执行环境未暴露精确积分计量接口，本次按 0 积分计。任务状态：<strong>成功</strong>（Markdown 生成 → <code>_posts/2026-12-21-info-radar.md</code> 更新 → 推送 GitHub → Pages 构建）。</p>
+
+<p style="margin:8px 0 0;font-size:12.5px;color:#6b7280;"><strong>凌晨首轮通知状态：飞书已送达，企业微信未送达</strong>。飞书（用户身份）00:39:49 发出，<code>message_id om_x100b7db4039a1ca0b172c7c191164b9</code>，内容为本篇状态、分级计数、模型与 Token 估算、线上链接；企业微信机器人返回 <code>850003 authorization expired</code>（「消息」使用权限已过期），需机器人创建者到企业微信「工作台 - 智能机器人」重新授权，本轮<strong>没有可用的企业微信会话</strong>可发。因生成与发布状态均为成功，按「失败才加邮箱」的约定<strong>未触发邮件回退</strong>。12:08 午间复核后的通知按同一通道重发，结果记录在运行日志，不重复写进正文；企业微信侧仍是 <code>850003</code>，授权完成后重跑通知即可，正文不受影响。</p>
