@@ -5,10 +5,10 @@ date: 2026-12-23 00:10:00 +0800
 permalink: /posts/info-radar-2026-12-23/
 categories: [Info, Deals, Dev]
 tags: [资讯雷达, Epic限免, 抓抓地牢, OpenWrt, 昇腾950DT, Google AI Pro, Zotero, Steam冬促]
-description: "2026-12-23 凌晨一轮：25 个来源里 13 个自动正常、2 个手工补取、11 个出口失败，取回 148 条并手工补 4 条。Epic 送出《抓抓地牢》24 小时限免；OpenWrt 25.12.7 修复 uhttpd CVSS 9.8 未授权 root 执行；无锡首个昇腾 950DT 集群上线并按 Token 计费；谷歌集中清退跨区 Google AI Pro 订阅。"
+description: "2026-12-23 凌晨一轮：25 个来源里 12 个自动正常、2 个手工补取、11 个自动失败，取回 148 条并手工补 4 条。Epic 送出《抓抓地牢》24 小时限免；OpenWrt 25.12.7 修复 uhttpd CVSS 9.8 未授权 root 执行；无锡首个昇腾 950DT 集群上线并按 Token 计费；谷歌集中清退跨区 Google AI Pro 订阅。"
 ---
 
-<p>这是 2026-12-23 的<strong>当日第一份、也是唯一一份</strong>雷达稿：此前 <code>_posts/</code> 里没有 12-23 的文件，按「一天一份」规则新建，后续同一天再跑只在本文件内更新。本轮 25 个来源里 <strong>13 个自动正常、2 个手工补取（Epic、Steam）、10 个出口层失败</strong>，自动取回 <strong>148 条</strong>，手工补 4 条，合计 <strong>152 条</strong>；分级 <strong>🔥 0 / ⭐ 9 / 👀 16</strong>。</p>
+<p>这是 2026-12-23 的<strong>当日第一份、也是唯一一份</strong>雷达稿：此前 <code>_posts/</code> 里没有 12-23 的文件，按「一天一份」规则新建，后续同一天再跑只在本文件内更新。本轮 25 个来源里 <strong>12 个自动正常、2 个手工补取（Epic、Steam）、11 个自动失败（10 个出口层 + 1 个 GitHub API 403）</strong>，自动取回 <strong>148 条</strong>，手工补 4 条，合计 <strong>152 条</strong>；分级 <strong>🔥 0 / ⭐ 9 / 👀 16</strong>。</p>
 
 <p>今天最值得动手的只有三件：<strong>Epic 的《抓抓地牢》只送 24 小时</strong>，今晚 24:00 截止；<strong>把 OpenWrt 升到 25.12.7</strong>，它修的是 uhttpd 里 CVSS 9.8 的未授权 root 执行；<strong>检查 Google AI Pro 是否被跨区清退</strong>。其余是可读可不读的行业动态与币圈观察。</p>
 
@@ -201,7 +201,7 @@ description: "2026-12-23 凌晨一轮：25 个来源里 13 个自动正常、2 �
 <tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">creleases</td><td>0</td><td style="color:#c0392b;">ERR</td><td>GitHub API 403（限流），未取到发版</td></tr>
 <tr style="border-bottom:1px solid #f2f4f6;"><td style="padding:6px 8px 6px 0;">coindesk</td><td>0</td><td style="color:#c0392b;">ERR</td><td>RSS 出口 000</td></tr>
 </tbody></table>
-<p style="font-size:13px;color:#6b7280;">自动取回 <strong>148 条</strong>（13 个来源正常），手工补 <strong>4 条</strong>，合计 <strong>152 条</strong>；<strong>10 个来源 ERR</strong>（其中 9 个是出口层失败、1 个 GitHub API 403），<code>epic</code> 解析判空与 <code>steam</code> 超时各 1 个，已手工补取。异常集中在境外源，境内源（IT之家、美国主机侦探、小众软件、阮一峰）全绿，判断是出口策略而不是站点改版。</p>
+<p style="font-size:13px;color:#6b7280;">自动取回 <strong>148 条</strong>（12 个来源正常），手工补 <strong>4 条</strong>，合计 <strong>152 条</strong>；<strong>11 个来源 ERR</strong>（其中 10 个是出口层失败、1 个 GitHub API 403），<code>epic</code> 解析判空与 <code>steam</code> 超时各 1 个，已手工补取。异常集中在境外源，境内源（IT之家、美国主机侦探、小众软件、阮一峰）全绿，判断是出口策略而不是站点改版。</p>
 <p><strong>④ 存档与发布</strong>：本地存档 <code>/tmp/info-radar/daily/2026-12-23.md</code>（本环境临时真源，六段结构）；Pages 稿 <code>_posts/2026-12-23-info-radar.md</code>，线上 <a href="https://oxygc.github.io/posts/info-radar-2026-12-23/">/posts/info-radar-2026-12-23/</a>（本次推送后按「Actions 结论 + 首页 last-modified + sitemap」三件套回读）。今天此前没有 12-23 的稿，按「一天一份」新建，不是更新旧文件。</p>
 </details>
 
